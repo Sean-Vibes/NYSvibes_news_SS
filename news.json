@@ -71,6 +71,20 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "Southern California's strongest quake in 12 years underscores a much greater risk",
+        "image": "https://media.zenfs.com/en/la_times_articles_853/1e848535568f7f5a04451c0a3fb2d9f2.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/weather-news/articles/magnitude-5-earthquake-wake-call-205419365.html",
+        "summary": "<figure><img alt=\"Part of the walkway in Terminal 7 at Los Angeles International Airport is blocked off after windows shattered\" height=\"560\" src=\"htt..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Iran used Starlink to help wage attacks on U.S. in early days of war",
+        "image": "https://media.zenfs.com/en/washington_post_articles_265/e427ead0bc6cdc2aff827f1def4015d3.jpg",
+        "link": "https://washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+        "summary": "<p>Elon Musk was fuming. It was the first week in March, and the United States and Israel had begun bombing Iran. In retaliation, Tehran was launching..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Despite midterm rout, Trump is doubling down on policies that voters rejected",
         "image": "https://media.zenfs.com/en/ap.org/59f22ae103935fe3728d0c861fb94c6c.jpg",
         "link": "https://www.yahoo.com/news/politics/articles/voters-delivered-rebuke-trump-sticking-125107361.html",
@@ -85,24 +99,24 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Thousands still without power after Thanksgiving storms bring wind, rain and floods",
-        "image": "https://media.zenfs.com/en/cbs_news_897/ffff2e81b4d5edc3b411408446f6bb8e.jpg_up.jpg",
-        "link": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
-        "summary": "<p></p><p></p><p>Tens of thousands across the country are still without power on Saturday following a <a href=\"https://www.cbsnews.com/news/thanksgivi..."
+        "title": "Supreme Court to decide whether assault weapons bans violate the Second Amendment",
+        "image": "https://media.zenfs.com/en/ap.org/3ca85db137cd2a7872a0c09311456193.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/supreme-court-decide-whether-assault-124341802.html",
+        "summary": "<p>WASHINGTON (AP) \u2014 Nicole Hockley was still in a fog of grief when she carried a photo of her 6-year-old son Dylan to the Connecticut Capitol. The i..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump officials to speed president's projects with special meeting before new Congress",
+        "source": "Deutsche Welle",
+        "title": "UN expert Albanese arrives in Mexico after Costa Rica denied entry",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/",
-        "summary": "<p>The chairman of a key federal review panel is calling a special Dec. 31 meeting to expedite several of President Donald Trump\u2019s planned constructio..."
+        "link": "https://www.dw.com/en/un-expert-albanese-arrives-in-mexico-after-costa-rica-denied-entry/a-80088482?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Francesca Albanese, a United Nations expert for the Palestinian territories, was denied entry to Costa Rica after immigration authorities said she was..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Magnitude 5.0 earthquake rattles L.A. area as smoke rises from nearby refinery",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-11/451c027e-9133-441f-9faf-39ea3ffd4918",
-        "link": "https://www.yahoo.com/news/us/article/magnitude-50-earthquake-rattles-los-angeles-area-as-smoke-rises-from-el-segundo-refinery-182502457.html",
-        "summary": "<p style=\"text-align: left;\">A magnitude 5.0 earthquake centered off Manhattan Beach shook the Los Angeles area on Saturday morning, according to the ..."
+        "source": "Deutsche Welle",
+        "title": "Amid Russian strikes, Ukraine restricts reporting on their impact",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact/a-80088461?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "As Russian strikes continue, the Ukrainian authorities have announced restrictions on media outlets reporting on damage to critical infrastructure...."
     },
     {
         "source": "Deutsche Welle",
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rej..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Albania: Clashes erupt at anti-government protest in Tirana",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Thousands of people have protested in Albania's capital, Tirana, demanding Prime Minister Edi Rama's resignation. Clashes broke out as police used tea..."
     }
 ]
