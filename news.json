@@ -36,38 +36,45 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Post-holiday travelers could face rough ride home as stormy weather hits parts of U.S.",
-        "image": "https://media.zenfs.com/en/us.abcnews.go.com/29fb1995f4777c3d1ad59c5da6184018.jpg",
-        "link": "https://abcnews.com/US/post-holiday-travelers-face-rough-ride-home-stormy/story?id=138512483",
-        "summary": "<div><p>A storm system is generating widespread strong winds across the South on Sunday, and rain and blustery conditions across parts of the Midwest,..."
+        "title": "Thousands of flights delayed as storms and crowds disrupt Thanksgiving travel",
+        "image": "https://media.zenfs.com/en/bbc_us_articles_995/a357328b79342af5cb8ea0e1be592c53.jpg_up.jpg",
+        "link": "https://www.bbc.com/news/articles/c6x29nl15n9po?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
+        "summary": "<figure>\n<img alt=\"Travelers wait in line at a security checkpoint at San Francisco International Airport (SFO) in San Francisco, California, US, on T..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Zelensky rejects U.S.-mediated peace deal with Russia that 'makes Ukraine pay'",
-        "image": "https://media.zenfs.com/en/the_hill_articles_341/67692b5ec863739121ee0326de92d2fb.jpg_up.jpg",
-        "link": "https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks/",
-        "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/67692b5ec863739121ee0326de92d2fb.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
+        "title": "Spain's election poised to return the far right to national power for 1st time since 1975",
+        "image": "https://media.zenfs.com/en/ap.org/26e4c365b721c10288813c76358e6478.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/spaniards-vote-election-dominated-housing-204022382.html",
+        "summary": "<p>MADRID (AP) \u2014 <a href=\"https://apnews.com/article/far-right-spain-vox-election-migration-cb1d921d60bbcdb5b11ec2056f9050a7\">Conservative and far-rig..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "More than 100 aftershocks follow magnitude 5.0 earthquake near Los Angeles",
+        "title": "More than 100 aftershocks follow L.A. quake as scientists expect more tremors",
         "image": "https://d29szjachogqwa.cloudfront.net/images/2026-11/451c027e-9133-441f-9faf-39ea3ffd4918",
         "link": "https://www.yahoo.com/news/us/article/magnitude-5-earthquake-los-angeles-manhattan-beach-el-segundo-refinery-152637587.html",
         "summary": "<p style=\"text-align: left;\">A magnitude 5.0 earthquake centered off Manhattan Beach shook the Los Angeles area on Saturday morning and was followed b..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "California's John Wayne Airport faces a renewed push to drop the actor's name",
-        "image": "https://media.zenfs.com/en/usa_today_news_641/d5af45643c3e426dfaa47f1f974845cf.jpg",
-        "link": "https://www.usatoday.com/story/news/state/california/2026/11/28/john-wayne-airport-renaming-vote-set-in-orange-county/92993132007/",
-        "summary": "<p>One of California\u2019s most recognizable airport names could soon disappear.</p>\n<p>Orange County supervisors are set to consider renaming John Wayne ..."
+        "title": "International Criminal Court meets under the cloud of U.S. sanctions",
+        "image": "https://media.zenfs.com/en/reuters.com/763b1a7247f230e992c1bf33af51341f.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/world/articles/international-criminal-court-meets-under-010512993.html",
+        "summary": "<p>By Stephanie van den Berg </p> <p>  THE HAGUE, Nov 30 (Reuters) - The International Criminal Court's 125 member states will discuss this week how t..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Incoming Democratic veterans call for end to Iran war \u2014 and Hegseth's tenure",
-        "image": "https://media.zenfs.com/en/politico_453/877ef762b479ab2bec29ddbc556c2a14.jpg",
-        "link": "https://www.politico.com/news/2026/11/29/incoming-democratic-veterans-iran-hegseth-impeachment-01184625",
-        "summary": "<p>Incoming Congressional Democratic Reps.-elect Cait Conley (N.Y.), Nancy Lacore (S.C.), and JoAnna Mendoza (Ariz.) are making ending the Iran war a ..."
+        "title": "Israeli Cabinet okays initial deployment of peacekeepers into Gaza",
+        "image": "https://media.zenfs.com/en/united_press_international_articles_356/26e6f02420edb2b5980702d9d2f025f6.jpg_up.jpg",
+        "link": "https://www.upi.com/Top_News/World-News/2026/11/29/Cabinet-okays-initial-deployment-peacekeepers-into-Gaza/8431795999690/",
+        "summary": "<figure>\n<img alt=\"UPI\" src=\"https://media.zenfs.com/en/united_press_international_articles_356/26e6f02420edb2b5980702d9d2f025f6.jpg_up.jpg\" />\n<figca..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Spain's conservatives and far-right win general election",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results m..."
     },
     {
         "source": "Deutsche Welle",
@@ -96,12 +103,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/israel-eisenkot-netanyahu-hold-unity-government-talks/a-80090741?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "The political rivals met for inconclusive talks after incumbent PM Netanyahu offered a power-sharing agreement. It was quickly met with skepticism by ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "2026 has been a year of political setbacks for the Kurds in their traditional areas of residence. Even in Iraq, they are now facing increasing pressur..."
     }
 ]
