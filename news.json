@@ -71,10 +71,24 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "3 pediatricians in the next Congress are ready to challenge RFK Jr.",
-        "image": "https://media.zenfs.com/en/politico_453/56efa7330d034d3fdd8d79637962a9bb.jpg",
-        "link": "https://www.politico.com/news/magazine/2026/12/05/annie-andrews-pediatricians-vaccines-kennedy-01187258",
-        "summary": "<p>Richard Pan first met Robert F. Kennedy Jr. behind closed doors in 2015, and it did not go well.</p> \n<p>Pan was a California state senator at the ..."
+        "title": "Sen. Chuck Schumer won't seek reelection in 2028 after fending off leadership challenge",
+        "image": "https://media.zenfs.com/en/reuters.com/6a481b4d346fbcc7e6e74d7063a72fe8.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/senator-chuck-schumer-retire-2028-100935011.html",
+        "summary": "<p>Dec 6 (Reuters) - US Senate Democratic leader Chuck Schumer will not seek re-election in 2028, he told \u200cthe New York Times in an interview publishe..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Multiple reported tornadoes in Texas and Oklahoma as severe storm sweeps east",
+        "image": "https://media.zenfs.com/en/us.abcnews.go.com/609b97e42cfac4b1f2db8d18247ce0c7.jpg",
+        "link": "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
+        "summary": "<div><p>Multiple tornadoes were reported across Oklahoma, Texas and Louisiana on Saturday as a cross-country storm continues to move east bringing sev..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
+        "image": "https://media.zenfs.com/en/ap.org/49aa2fe76eef591b1189df7e51260eca.jpg",
+        "link": "https://www.yahoo.com/news/us/articles/yorkers-march-across-brooklyn-bridge-215229845.html",
+        "summary": "<p>NEW YORK (AP) \u2014 New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for <a href=\"..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -85,58 +99,44 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Downing of U.S. fighter jet near Hormuz under investigation as friendly fire incident",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-        "summary": "<p></p><p></p><p>An American F-16 fighter jet went down near the Strait of Hormuz on Friday, two U.S. officials told CBS News. The pilot was rescued b..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Mangione calls praise for him 'unwarranted' as he takes responsibility for CEO killing",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/69fd4c50-96a0-4b16-b051-04747010cdd2",
-        "link": "https://www.yahoo.com/news/us/article/luigi-mangione-refutes-his-celebrity-in-apology-letter-to-the-court-i-am-certainly-not-a-hero-204004005.html",
-        "summary": "<p style=\"text-align: left;\">Luigi Mangione has attempted to distance himself from those who have idolized him as a folk hero after he <a class=\"link\"..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "White Christmas forecast faces an El Ni\u00f1o twist",
-        "image": "https://media.zenfs.com/en/usa_today_news_641/35bc785add90b6196fdb33ef1434fb87.jpg_up.jpg",
-        "link": "https://www.usatoday.com/story/news/weather/2026/12/05/early-white-christmas-forecast/93057921007/",
-        "summary": "<p>It's early December, time for folks to start wondering about their chances for a white Christmas.</p>\n<p>&quot;While it is too early to predict spe..."
+        "title": "Jensen Huang's Senate grilling may be just a preview for what Big Tech has coming",
+        "image": "https://media.zenfs.com/en/bbc_us_articles_995/28491dd14c168e6d0cbb86f15d67ca0b.jpg",
+        "link": "https://www.bbc.com/news/articles/cmlywz07290po?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
+        "summary": "<figure>\n<img alt=\"A black-and-white image of Sam Altman, Jensen Huang, Elon Musk, and Mark Zuckerberg, above a red image of an American flag and the ..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Human remains found after shark attack on surfer in Australia",
+        "title": "German car industry lags in international comparison",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A surfboard was also found by the search and rescue operation launched after the reported shark attack...."
+        "link": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is f..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+        "title": "Search resumes for missing MH370 plane, families say",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten t..."
+        "link": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "An undersea search effort to locate missing flight MH370 is set to resume on Sunday. The passenger jet disappeared from radar screens 12 years ago...."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+        "title": "Less sex, fewer children: How technology is changing our sexuality",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Five Pakistanis, two Australians and one South African were killed when militants seized a mining project in Balochistan province. A Pakistani soldier..."
+        "link": "https://www.dw.com/en/less-sex-fewer-children-how-technology-is-changing-our-sexuality/a-80123709?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "People around the world are having less sex and fewer children. Researchers believe that such factors as smartphones, pornography and sex dolls may be..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "US military executes Fort Hood shooter by firing squad",
+        "title": "Germany is desperately seeking its fighter jet of the future",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Nidal Hasan killed 13 people and injured over 30 more in a 2009 shooting. His execution, which he had repeatedly appealed, marked the first time the U..."
+        "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an altern..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Yemen: Saudi coalition launches operation against Houthis",
+        "title": "Barrow seeking third term in Gambia's presidential election",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Hostilities in Yemen continue to escalate as Saudi-led forces announce operation against the Iran-backed Houthis, who in turn have threatened to targe..."
+        "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Polls show incumbent Adama Barrow is on course for a third election victory, despite rising voter concern about inflation and the country's unstable e..."
     }
 ]
