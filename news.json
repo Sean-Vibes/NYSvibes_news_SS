@@ -1,6 +1,27 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "DoorDash Will No Longer Allow Hemp Product Deliveries Through Its Platform Due To Federal Ban",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/doordash-will-no-longer-allow-hemp-product-deliveries-through-its-platform-due-to-federal-ban/",
+        "summary": "<p>The on-demand delivery platform DoorDash says it will no longer support sales of consumable hemp-derived products due to a federal ban that is set ..."
+    },
+    {
+        "source": "Marijuana Moment",
+        "title": "House Funding Bill Would Not Delay This Week\u2019s Hemp THC Product Ban, Leaving Industry\u2019s Fate To Senate",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/house-funding-bill-would-not-delay-this-weeks-hemp-thc-product-ban-leaving-industrys-fate-to-senate/",
+        "summary": "<p>House leaders on Tuesday unveiled legislation to fund the government that does not include any provisions to prevent the federal recriminalization ..."
+    },
+    {
+        "source": "Marijuana Moment",
+        "title": "Federal Court Lifts Block On DEA Medical Marijuana Rules That Companies And States Say Will Upend Markets And Patient Access",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/federal-court-lifts-block-on-dea-medical-marijuana-rules-that-companies-and-states-say-will-upend-markets-and-patient-access/",
+        "summary": "<p>A federal court has lifted a stay it had imposed last month blocking the Drug Enforcement Administration (DEA) from enforcing new restrictions it i..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "DEA Says Federal Court \u2018Mistakenly\u2019 Overturned Its Stance That The Synthetic Cannabis Compound HHC Is Illegal",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/dea-says-federal-court-mistakenly-overturned-its-stance-that-the-synthetic-cannabis-compound-hhc-is-illegal/",
@@ -14,25 +35,18 @@
         "summary": "<p>A bipartisan pair of lawmakers has filed a new bill to provide a regulatory structure for hemp as industry stakeholders scramble to convince Congre..."
     },
     {
-        "source": "Marijuana Moment",
-        "title": "Bipartisan Lawmakers Weigh In On Friday\u2019s Federal Hemp THC Ban With Competing Letters",
+        "source": "MJBizDaily",
+        "title": "Controversial DEA directive to medical marijuana operators back in effect after court lifts temporary stay",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/bipartisan-lawmakers-weigh-in-on-fridays-federal-hemp-thc-ban-with-competing-letters/",
-        "summary": "<p>Lawmakers on both sides of the hemp debate are pressing House leadership to address their concerns in a large-scale funding bill as the scheduled f..."
+        "link": "https://mjbizdaily.com/news/controversial-dea-directive-to-medical-marijuana-operators-back-in-effect-after-court-lifts-temporary-stay/619509/",
+        "summary": "<p>Medical cannabis businesses seeking DEA recognition following medical marijuana rescheduling need to comply with new DEA rules forbidding business ..."
     },
     {
-        "source": "Marijuana Moment",
-        "title": "Farm Bill\u2019s new hemp provisions (Newsletter: December 8, 2026)",
+        "source": "MJBizDaily",
+        "title": "Bipartisan House letter seeks hemp fix before Friday deadline",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/farm-bills-new-hemp-provisions-newsletter-december-8-2026/",
-        "summary": "<p>NC gov talks state marijuana stores; PA Senate cannabis committee; States that could legalize in 2027; DEA rescheduling &#38; corporate capture op-..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "Nation\u2019s Largest Employee-Owned Marijuana Company Marks First Anniversary Of New Business Structure",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/nations-largest-employee-owned-marijuana-company-marks-first-anniversary-of-new-business-structure/",
-        "summary": "<p>\u201cThe coolest part of this was that the company stays local, and you know it\u2019s not being sold to some outside operator.&#8221; By Rebecca Rivas, Mis..."
+        "link": "https://mjbizdaily.com/news/bipartisan-house-letter-seeks-hemp-fix-before-friday-deadline/619506/",
+        "summary": "<p>With the White House backing a fix and three bipartisan bills pending, 41 House members want hemp relief in the funding bill.</p>\n<p><a href=\"https..."
     },
     {
         "source": "MJBizDaily",
@@ -56,53 +70,60 @@
         "summary": "<p>The fight over hemp THC is leading to a split in the Republican Party, but products have already disappeared from shelves. </p>\n<p><a href=\"https:/..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "Cultivation or compliance? How cannabis operators can expand globally in 2027.",
+        "source": "yahoo.com/news Top Stories",
+        "title": "House and Senate Republicans are divided as the clock ticks toward a shutdown",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-iran-war-shut-down_5329.jpg",
+        "link": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-looming-congress-remains-divided-over-key-issues-180815287.html",
+        "summary": "<p style=\"text-align: left;\">Congress is running out of time to prevent a government shutdown. Lawmakers have until midnight on Friday to enact a spen..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Pelosi urges Democrats to take 'transformational' action in farewell speech to the House",
+        "image": "https://media.zenfs.com/en/cbs_news_897/6f71be2475fd2616a6d3b3603c34672d.jpg_up.jpg",
+        "link": "https://www.cbsnews.com/news/nancy-pelosi-farewell-address-house-of-representatives/",
+        "summary": "<p></p><p></p><p>Washington \u2014 In her final speech on the House floor, House Speaker emerita Nancy Pelosi urged her Democratic colleagues to take &quot..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "As AOC opts out, a look at possible presidential candidates \u2014 and what the polls say",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-2028-presidental-race_3433.jpg",
+        "link": "https://www.yahoo.com/news/politics/article/2028-election-whos-lining-up-to-run-for-president--and-how-do-they-rank-in-the-polls-182009878.html",
+        "summary": "<p style=\"text-align: left;\">The 2026 midterm elections are finally over \u2026 which means the 2028 presidential contest can finally begin.</p><p style=\"t..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Trump calls for 'retribution' following fatal NYC subway attack on 'Jacky' Liang Jie Cai",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-donald-trump-jacky-1_6019.jpg",
+        "link": "https://www.yahoo.com/news/us/article/trump-calls-for-retribution-following-beating-death-of-jacky-liang-jie-cai-194224524.html",
+        "summary": "<p style=\"text-align: left;\">People around the country are demanding justice following <a class=\"link\" href=\"https://www.yahoo.com/news/us/article/jac..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Trump administration to cut military ties with Canada as 50% tariffs on autos loom",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/cultivation-or-compliance-how-cannabis-operators-can-expand-globally-in-2027/619471/",
-        "summary": "<p>Global cannabis competition is already heating up in new key markets, but long-term winners can guarantee success with a focus on compliance over c..."
+        "link": "https://finance.yahoo.com/markets/article/trump-administration-moves-to-cut-military-ties-with-canada-as-50-auto-tariffs-loom-140658964.html",
+        "summary": "<p style=\"text-align: left;\">The US Department of Defense has reportedly drafted new plans to remove the Canadian Armed Forces from US-led military ex..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "MJBizCon and Budist crown 2026 MJBowl winners across three cannabis markets",
+        "source": "Deutsche Welle",
+        "title": "President Steinmeier's Middle East farewell tour: A focus on diplomacy",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/mjbizcon-and-budist-crown-2026-mjbowl-winners-across-three-cannabis-markets/619450/",
-        "summary": "<p>The MJBowl, an intrastate cannabis competition presented by MJBiz and cannabis ratings and review platform Budist, celebrates the quality, craftsma..."
+        "link": "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His ..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Rep. Alexandria Ocasio-Cortez says she's running for Senate in 2028",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/5c6f5b2d-3430-4111-a981-f766169fea4d",
-        "link": "https://www.yahoo.com/news/politics/article/rep-alexandria-ocasio-cortez-says-shes-running-for-senate-in-2028-131603473.html",
-        "summary": "<p style=\"text-align: left;\">Rep. Alexandria Ocasio-Cortez is running for U.S. Senate. The 37-year-old Bronx-born congresswoman, who has emerged in re..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Thune offers big concession to Democrats on megabill to prevent shutdown",
-        "image": "https://media.zenfs.com/en/the_hill_articles_341/01bfa6e46c27f8d9cdba5c049b5f48f5.jpg_up.jpg",
-        "link": "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/",
-        "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/01bfa6e46c27f8d9cdba5c049b5f48f5.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Boy charged in subway attack 'wasn't being loved enough,' family friend says",
+        "source": "Deutsche Welle",
+        "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.yahoo.com/news/us/article/13-year-old-suspect-in-subway-attack-on-jacky-liang-jie-cai-wasnt-being-loved-enough-neighbor-says-155433155.html",
-        "summary": "<p style=\"text-align: left;\">One of the teenagers charged with murder in the beating death of Brooklyn chef &quot;Jacky&quot; Liang Jie Cai in a subwa..."
+        "link": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it t..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Mamdani wants higher taxes on the wealthy to pay for child care and free buses",
-        "image": "https://media.zenfs.com/en/bloomberg_holding_pen_162/67b4405d2f1db4f71ecdc5994669173c.jpg",
-        "link": "https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html",
-        "summary": "<p>(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city\u2019s highest earners and most pr..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Microsoft president warns AI is 'slipping beyond our control'",
+        "source": "Deutsche Welle",
+        "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-        "summary": "<p style=\"text-align: left;\">Microsoft (<a class=\"link\" href=\"https://finance.yahoo.com/quote/MSFT/\" rel=\"\" target=\"_blank\">MSFT</a>) is the latest te..."
+        "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deep..."
     },
     {
         "source": "Deutsche Welle",
@@ -117,26 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deep..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "What Barrow's third term means for Gambia",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/what-barrow-s-third-term-means-for-gambia/a-80168897?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Ten years after ousting longtime ruler Yahya Jammeh, Gambian President Adama Barrow is now firmly part of the establishment. His third term could resh..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "AfD in power: What their rule will mean for Saxony-Anhalt",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/afd-in-power-what-their-rule-will-mean-for-saxony-anhalt/a-80164897?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The small eastern state of Saxony-Anhalt is now making history as the AfD takes over the government. What do they want to change?..."
     }
 ]
