@@ -1,6 +1,13 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "Hemp And Marijuana Industries Should Unite To Ask Congress To Regulate THC By Dose, Not By Source (Op-Ed)",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/hemp-and-marijuana-industries-should-unite-to-ask-congress-to-regulate-thc-by-dose-not-by-source-op-ed/",
+        "summary": "<p>\u201cFive milligrams on a label should mean the same thing whether the THC came from a hemp farm or a licensed marijuana facility.\u201d By Neil M. Willner,..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "Medical Marijuana Companies Say Faster Ruling In DEA Lawsuit Is Difference Between Businesses \u2018Damaged\u2019 And \u2018Gone For Good\u2019",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/medical-marijuana-companies-say-faster-ruling-in-dea-lawsuit-is-difference-between-businesses-damaged-and-gone-for-good/",
@@ -28,11 +35,11 @@
         "summary": "<p>A Republican South Carolina lawmaker whose medical marijuana legislation has twice passed the Senate has filed a new version for 2027 that faults s..."
     },
     {
-        "source": "Marijuana Moment",
-        "title": "Top Iowa GOP Lawmakers Are Skeptical Of New Democratic Governor\u2019s Marijuana Legalization Plan",
+        "source": "MJBizDaily",
+        "title": "DEA medical marijuana registration poses conundrum in Virginia",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/top-iowa-gop-lawmakers-are-skeptical-of-new-democratic-governors-marijuana-legalization-plan/",
-        "summary": "<p>Republican leaders of both chambers of Iowa&#8217;s legislature are expressing skepticism about the incoming Democratic governor&#8217;s plan to le..."
+        "link": "https://mjbizdaily.com/news/dea-medical-marijuana-registration-creates-standoff-in-virginia-register-or-lose-access-to-adult-use-market/619670/",
+        "summary": "<p>In Virginia, the only adult-use market scheduled to open next year, medical cannabis operators may have to choose between their newfound federal st..."
     },
     {
         "source": "MJBizDaily",
@@ -63,11 +70,11 @@
         "summary": "<p>Cannabis operators have spent the past year hearing about AI from nearly every vendor they work with. Many have already started experimenting with ..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "Cannabis in a holiday gift box? How Christmas sales show the challenge of marijuana multipacks.",
+        "source": "yahoo.com/news Top Stories",
+        "title": "Lutnick faces mounting scrutiny ahead of high-stakes hearing on AI chip exports",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/cannabis-in-a-holiday-gift-box-how-christmas-sales-show-the-challenge-of-marijuana-multipacks/619606/",
-        "summary": "<p>Cannabis devices and products are popular holiday gifts, but state rules still haven't caught up with reality - creating problems at retail for mul..."
+        "link": "https://finance.yahoo.com/markets/article/lutnick-points-fingers-as-he-prepares-for-senate-grilling-on-thursday-204153957.html",
+        "summary": "<p style=\"text-align: left;\">Facing a grilling in the US Senate on Thursday over his role in allowing advanced chips into China, Commerce Secretary Ho..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -78,31 +85,52 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "China says Trump told Xi he's willing to sell more U.S. chips to Beijing",
-        "image": "https://media.zenfs.com/en/bloomberg_holding_pen_162/36126e2e95ebce482fd42c28479f95ee.jpg",
-        "link": "https://finance.yahoo.com/technology/articles/china-says-trump-vowed-cooperate-055940542.html",
-        "summary": "<p>(Bloomberg) -- US President Donald Trump and Chinese leader Xi Jinping agreed to cooperate on chips, Chinese state media reported after the two men..."
+        "title": "'I was looking to win': Soldier who bet on raid defends his $400,000 Polymarket windfall",
+        "image": "https://media.zenfs.com/en/us.abcnews.go.com/2566ee70096427e504e6d5510e256e6c.jpg",
+        "link": "https://abcnews.com/US/soldier-trial-polymarket-bets-concedes-received-classified-information/story?id=138975859",
+        "summary": "<div><p>U.S. Army Master Sergeant Gannon Van Dyke, on trial after winning hundreds of thousands of dollars for betting on the military operation that ..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Supreme Court tosses finding that Alabama map was discriminatory",
-        "image": "https://media.zenfs.com/en/cbs_news_897/41544c012b37ec7ea444ce0733d44e3d.jpg",
-        "link": "https://www.cbsnews.com/news/supreme-court-alabama-congressional-maps-redistricting/",
-        "summary": "<p></p><p></p><p>Washington \u2014 The Supreme Court on Wednesday tossed out a lower court decision that found an <a href=\"https://www.cbsnews.com/news/sup..."
+        "title": "Senate gives up on confirming Army general grilled over deadly Port Shuaiba attack",
+        "image": "https://media.zenfs.com/en/the_hill_articles_341/24a1f714322715c50965b87d6f374699.jpg_up.jpg",
+        "link": "https://thehill.com/policy/defense/6284836-senate-stalls-patrick-frank-nomination/",
+        "summary": "<figure><img height=\"508\" src=\"https://media.zenfs.com/en/the_hill_articles_341/24a1f714322715c50965b87d6f374699.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Supreme Court will hear Trump's appeal of $83 million E. Jean Carroll verdict",
+        "title": "House ethics panel says Texas Democrat Henry Cuellar likely accepted improper gifts",
+        "image": "https://media.zenfs.com/en/cbs_news_897/588cef80f4edff24b8ff6cfec3fdf077.jpg_up.jpg",
+        "link": "https://www.cbsnews.com/news/house-ethics-committee-henry-cuellar-report/",
+        "summary": "<p></p><p></p><p>Washington \u2014 Members of the House Ethics Committee <a href=\"https://ethics.house.gov/wp-content/uploads/2026/12/Press-Release-Rep.-Cu..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "EU appoints de Cos new head of European Central Bank",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.deseret.com/politics/2026/12/16/supreme-court-agrees-to-hear-president-trump-appeal-to-throw-out-e-jean-carroll-defamation-payout/",
-        "summary": "<figure>\n<img alt=\"E. Jean Carroll exits the New York Federal Court after former President Donald Trump appeared in court, Sept. 6, 2024, in New York...."
+        "link": "https://www.dw.com/en/eu-appoints-de-cos-new-head-of-european-central-bank/a-80246297?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Spanish economist Pablo Hernandez de Cos will replace the departing Christine Lagarde as ECB president in February. De Cos is considered an advocate o..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Google to pay $1 billion and let schools opt out of AI mode in FTC settlement",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-06/621e96c1-9796-475b-bfd9-f6bf76610848",
-        "link": "https://tech.yahoo.com/ai/breaking-news/article/google-will-let-schools-search-without-ai-as-part-of-a-1-billion-ftc-settlement-183112787.html",
-        "summary": "<p style=\"text-align: left;\">Google will allow students and schools to use its search engine without AI features as part of an agreement with the Fede..."
+        "source": "Deutsche Welle",
+        "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Ukraine wants to boost mobilization despite war fatigue",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "So far, many Ukrainians with jobs were able to able to obtain military deferments but the government is now tightening the criteria. Tens of thousands..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her...."
     },
     {
         "source": "Deutsche Welle",
@@ -110,33 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/shamonda-a-cattle-virus-has-infected-humans-for-the-first-time/a-80237807?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "A virus that circulates in European cattle has infected humans for the first time, killing one person in France in October. Antibodies have since been..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "France: Le Pen's RN rejects calls to skip Holocaust survivor memorial",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/france-le-pen-s-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Could US President Trump push for military intervention in Cuba?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Israel's military confirmed that an artillery shell hit a United Nations facility in southern Syria, expressing regret over the \"unintended hit.\" Syri..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "European Union and India sign 'landmark' trade deal",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GD..."
     }
 ]
