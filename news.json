@@ -43,6 +43,20 @@
     },
     {
         "source": "MJBizDaily",
+        "title": "Massachusetts advances sweeping changes to cannabis regulations",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://mjbizdaily.com/news/massachusetts-advances-sweeping-changes-to-cannabis-regulations/619695/",
+        "summary": "<p>If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become pat..."
+    },
+    {
+        "source": "MJBizDaily",
+        "title": "How Jetty Extracts balances cannabis quality standards with multistate expansion",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://mjbizdaily.com/news/how-jetty-extracts-balances-cannabis-quality-standards-with-multistate-expansion/619650/",
+        "summary": "<p>Any brand can claim clean. Jetty backs it up with independent audits, earning New York's first Enviroclean certification.</p>\n<p><a href=\"https://m..."
+    },
+    {
+        "source": "MJBizDaily",
         "title": "DEA medical marijuana registration poses tough question for Virginia MSOs",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://mjbizdaily.com/news/dea-medical-marijuana-registration-creates-standoff-in-virginia-register-or-lose-access-to-adult-use-market/619670/",
@@ -56,32 +70,11 @@
         "summary": "<p>The federal agency says hemp THC products over the new federal limit will be treated like any other Schedule 1 drug.</p>\n<p><a href=\"https://mjbizd..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "North Carolina panel recommends government-run marijuana stores",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/north-carolina-panel-recommends-government-run-marijuana-stores/619672/",
-        "summary": "<p>North Carolina cannabis council wants adult-use marijuana sold in ABC-style stores. Now it's up to lawmakers when they return in January.</p>\n<p><a..."
-    },
-    {
-        "source": "MJBizDaily",
-        "title": "Missouri drops Metrc, awards $2.2 million cannabis tracking contract to competitor",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/missouri-drops-metrc-awards-2-2-million-cannabis-tracking-contract-to-competitor/619657/",
-        "summary": "<p>Following New Mexico, Missouri has replaced cannabis track-and-trace leader Metrc, signing a $2.2 million seed-to-sale deal with GrowerIQ.</p>\n<p><..."
-    },
-    {
         "source": "yahoo.com/news Top Stories",
-        "title": "Congress overrode Trump's Epstein bill veto. The files could still be delayed.",
+        "title": "Why legal experts say the battle over the Epstein files is far from over",
         "image": "https://media.zenfs.com/en/reuters.com/624803d1b86829541061883f0741bee1.jpg_up.jpg",
         "link": "https://www.yahoo.com/news/politics/articles/explainer-congress-overrode-trump-veto-231045375.html",
         "summary": "<p style=\"text-align: left;\">By Jan Wolfe</p><p style=\"text-align: left;\">WASHINGTON, Dec 17 (Reuters) - Congressional Republicans rebelled against Pr..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Key takeaways from Lutnick's testimony on Nvidia and the flow of advanced chips to China",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-nvidia-senate_9795.jpg",
-        "link": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html",
-        "summary": "<p style=\"text-align: left;\">Commerce Secretary Howard Lutnick sat for <a class=\"link\" href=\"https://www.yahoo.com/news/politics/live/commerce-secreta..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -92,51 +85,58 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Elizabeth Holmes says she should be released because prosecutors hid evidence",
-        "image": "https://media.zenfs.com/en/cnn_articles_875/287f29aa5e33b4a11fa955d72aaf0c74.jpg_up.jpg",
-        "link": "https://www.cnn.com/2026/12/17/us/elizabeth-holmes-prosecutors-evidence-motion",
-        "summary": "<figure><img alt=\"Former Theranos CEO Elizabeth Holmes leaves federal court in San Jose, California, March 17, 2023. - Jeff Chiu/AP/File\" height=\"540\"..."
+        "title": "Kamala Harris is considering a 2028 run. Many Democratic-leaning voters oppose it.",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-2028-presidental-race_3433.jpg",
+        "link": "https://www.yahoo.com/news/politics/article/2028-election-whos-lining-up-to-run-for-president--and-how-do-they-rank-in-the-polls-182009878.html",
+        "summary": "<p style=\"text-align: left;\">The 2026 midterm elections are finally over \u2026 which means the 2028 presidential contest can finally begin.</p><p style=\"t..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Ex-Okla. death row inmate Richard Glossip won't return to prison after 29 years locked up",
-        "image": "https://media.zenfs.com/en/the_oklahoman_natl_articles_469/827eba24ab8209b7403edbd03434576d.jpg",
-        "link": "https://www.oklahoman.com/story/news/crime/2026/12/17/richard-glossip-oklahoma-sentenced-accessory-to-murder/93281239007/",
-        "summary": "<div><p>Former death row inmate <a href=\"https://www.oklahoman.com/story/news/crime/2026/12/16/richard-glossip-faces-sentencing-as-dead-man-walking-nu..."
+        "title": "Lutnick points to other Trump officials in Nvidia chip probe: 5 takeaways",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-nvidia-senate_9795.jpg",
+        "link": "https://www.yahoo.com/news/politics/article/lutnick-deflects-responsibility-for-nvidia-chip-smuggling-to-china-key-takeaways-from-the-commerce-secretarys-hearing-on-export-controls-huang-affair-and-national-security-204727584.html",
+        "summary": "<p style=\"text-align: left;\">Commerce Secretary Howard Lutnick sat for <a class=\"link\" href=\"https://www.yahoo.com/news/politics/live/commerce-secreta..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Richard Glossip walks free after facing 9 execution dates and 29 years locked up",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/ec43f962-4ddb-423d-a147-17a3cd3dab4c",
+        "link": "https://www.yahoo.com/news/us/article/richard-glossip-walks-free-after-facing-9-execution-dates-and-nearly-30-years-on-death-row-100338957.html",
+        "summary": "<p style=\"text-align: left;\">Former death row prisoner Richard Glossip walked out of an Oklahoma City courtroom on Thursday after a judge credited the..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Bondi attack may not have been preventable, Australia inquiry says",
+        "title": "UK PM Burnham says half-size senate to replace House of Lords",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The antisemitism probe found that there were no intelligence failures before the Hanukkah massacre at Australia's Bondi Beach last year...."
+        "link": "https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "British Prime Minister Andy Burnham on Friday said he would replace the roughly 800-member House of Lords with a chamber at least 50% smaller, whose m..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "New York: 15-year-old girl bailed in Jacky Liang murder case",
+        "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A girl suspected of involvement in the death of Chinese cook Liang Jiecai has been released, pending trial. The teen is not accused of murder but of a..."
+        "link": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Kerch Bridge is a key supply road between Russia and the peninsula, which it illegally annexed in 2014...."
     },
     {
         "source": "Deutsche Welle",
-        "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
+        "title": "Mudslide in Peruvian Andes causes death and destruction",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "In a bad-tempered Senate hearing, Howard Lutnick denied he was \"soft\" on national security and rejected calls to resign for a failure of oversight of ..."
+        "link": "https://www.dw.com/en/mudslide-in-peruvian-andes-causes-death-and-destruction/a-80260655?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Search and rescue operations are underway after a mudslide killed at least 19 people. Almost two dozen homes have been destroyed...."
     },
     {
         "source": "Deutsche Welle",
-        "title": "US sees more departures than arrivals amid immigration crackdown",
+        "title": "US Congress votes overwhelmingly to ban Chinese cars",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/us-sees-more-departures-than-arrivals-amid-immigration-crackdown/a-80260027?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "For the first time in 72 years, the United States has recorded its first net migration loss. Donald Trump's immigration crackdown has seen a surge of ..."
+        "link": "https://www.dw.com/en/us-congress-votes-overwhelmingly-to-ban-chinese-cars/a-80260621?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The US House of Representatives and Senate have approved a bill to keep Chinese automobiles out of the US market for at least 15 years. It now needs P..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Israel-Syria security deal in high demand, but details still unclear",
+        "title": "Why UN's search for a new leader has proven to be so difficult",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Is..."
+        "link": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "UN Secretary-General Antonio Guterres's term ends in two weeks. Despite having a year to decide, the Security Council still can't agree on a successor..."
     }
 ]
