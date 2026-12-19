@@ -36,14 +36,14 @@
     },
     {
         "source": "MJBizDaily",
-        "title": "No retroactive federal tax relief after marijuana rescheduling, \u2018confusing\u2019 new IRS guidance says",
+        "title": "No retroactive 280E tax relief after marijuana rescheduling, \u2018confusing\u2019 new IRS guidance says",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://mjbizdaily.com/news/no-retroactive-federal-tax-relief-after-marijuana-rescheduling-confusing-new-irs-guidance-says/619738/",
         "summary": "<p>Cannabis operators that owe past-year federal taxes under Internal Revenue Code Section 280E still owe even after medical marijuana rescheduling, t..."
     },
     {
         "source": "MJBizDaily",
-        "title": "\u2018Real short term hardship\u2019 across cannabis industry as DEA judge recommends against full marijuana rescheduling",
+        "title": "\u2018Real short term hardship\u2019 across cannabis industry as DEA judge recommends no full marijuana rescheduling",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://mjbizdaily.com/news/real-short-term-hardship-across-cannabis-industry-as-dea-judge-recommends-against-full-marijuana-rescheduling/619732/",
         "summary": "<p>The cannabis industry absorbed a blow Friday after the DEA's top administrative law judge said the Trump Justice Department failed to make a case t..."
@@ -71,13 +71,6 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "JD Vance faces mixed reactions at Turning Point conference as he weighs presidential bid",
-        "image": "https://media.zenfs.com/en/ap.org/6a54cd1b9df92bd1a136642c3043e56e.jpg",
-        "link": "https://www.yahoo.com/news/politics/articles/vance-taking-center-stage-turning-135222912.html",
-        "summary": "<p>WASHINGTON (AP) \u2014 <a href=\"https://apnews.com/hub/jd-vance\">JD Vance</a> will address <a href=\"https://apnews.com/article/turning-point-americafest..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
         "title": "A major storm could disrupt holiday travel. These are the days to watch.",
         "image": "https://media.zenfs.com/en/the_weather_channel_articles_180/380cafa4a62e14e634e12f9ca3de2954.gif",
         "link": "https://weather.com/2026/12/17/travel/christmas-travel-forecast-storm-midwest-south-east",
@@ -85,10 +78,10 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Iran has yet to break the U.S. blockade but is escalating attacks on ships",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/279d20c2-b014-4cf7-97d2-775a7d89fa18",
-        "link": "https://washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
-        "summary": "<p style=\"text-align: left;\">Iran is expanding the number and geographic range of its strikes in the Strait of Hormuz and around the Persian Gulf, hit..."
+        "title": "Vance gets rough reception at Turning Point as he tries to rally crowd",
+        "image": "https://media.zenfs.com/en/ap.org/cc69c7a3d063c61875eb44f2d9a493c5.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/vance-taking-center-stage-turning-135222912.html",
+        "summary": "<p>PHOENIX (AP) \u2014 Vice President <a href=\"https://apnews.com/hub/jd-vance\">JD Vance</a> fought through boos and heckles on Saturday at <a href=\"https:..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -99,10 +92,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Luigi Mangione faces another trial. His own words could be used against him.",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/ap26344527094067_9728.jpg",
-        "link": "https://www.yahoo.com/news/us/article/luigi-mangione-sentenced-35-years-state-murder-trial-whats-next-185624932.html",
-        "summary": "<p style=\"text-align: left;\">Luigi Mangione was sentenced to more than 35 years in federal prison for the killing of <a class=\"link\" href=\"https://www..."
+        "title": "Diplomats warned of an alleged $200 million Nvidia chip ring 6 months before U.S. acted",
+        "image": "https://media.zenfs.com/en/cbs_news_897/7645ba3a1e9f8579e2127c9b6ea87867.jpg_up.jpg",
+        "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+        "summary": "<p></p><p></p><p>A Taiwanese company that the U.S. Department of Commerce added to its <a href=\"https://public-inspection.federalregister.gov/2026-260..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Pete Hegseth and Erika Kirk encourage AmericaFest crowd to have babies",
+        "image": "https://media.zenfs.com/en/usa_today_news_641/1a265301917f3e7ec89cd035cd255306.jpg",
+        "link": "https://www.usatoday.com/story/news/politics/2026/12/19/hegseth-kirk-encourage-procreation-at-americafest/93309901007/",
+        "summary": "<p>Pentagon chief <a href=\"https://www.usatoday.com/news/politics/pete-hegseth/\" target=\"_blank\">Pete Hegseth</a> used his speech at Turning Point USA..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Chile suspends Anglo American copper mine after pollution spill",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prom..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating..."
     },
     {
         "source": "Deutsche Welle",
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/doctors-police-urge-ban-on-new-year-s-eve-fireworks-in-germany/a-80262401?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "A Swiss referendum in favor of banning firecrackers is driving calls for a ban on private fireworks displays in Germany. But some Germans, along with ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Sudan war still world's largest humanitarian crisis",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damag..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Romania says Russia is targeting ships in Black Sea drone attacks",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a d..."
     }
 ]
