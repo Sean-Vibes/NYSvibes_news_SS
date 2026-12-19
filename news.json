@@ -1,6 +1,13 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "Trump\u2019s Position On Cannabis Is \u2018Abundantly Clear,\u2019 White House Says As DEA Judge Recommends Keeping Non-Medical Marijuana In Schedule I",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/trumps-position-on-cannabis-is-abundantly-clear-white-house-says-as-dea-judge-recommends-keeping-non-medical-marijuana-in-schedule-i/",
+        "summary": "<p>The White House says President Donald Trump has made his position on hemp and marijuana \u201cabundantly clear\u201d\u2014but it isn\u2019t directly addressing a Drug ..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "Federal Appeals Court Agrees To Fast-Track Medical Marijuana Companies\u2019 Lawsuit Over DEA Supply Chain Restrictions",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/federal-appeals-court-agrees-to-fast-track-medical-marijuana-companies-lawsuit-over-dea-supply-chain-restrictions/",
@@ -28,11 +35,11 @@
         "summary": "<p>A Drug Enforcement Administration (DEA) judge is recommending that non-medical marijuana remain a Schedule I substance under federal law\u2014rejecting ..."
     },
     {
-        "source": "Marijuana Moment",
-        "title": "Texas Bill Would Expand Medical Marijuana Program By Legalizing Smokable Flower And Letting Patients Get It For Any Condition",
+        "source": "MJBizDaily",
+        "title": "No retroactive federal tax relief after marijuana rescheduling, \u2018confusing\u2019 new IRS guidance says",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/texas-bill-would-expand-medical-marijuana-program-by-legalizing-smokable-flower-and-letting-patients-get-it-for-any-condition/",
-        "summary": "<p>A Texas Democratic lawmaker has filed a bill to dramatically expand the state&#8217;s limited medical marijuana program\u2014letting doctors recommend c..."
+        "link": "https://mjbizdaily.com/news/no-retroactive-federal-tax-relief-after-marijuana-rescheduling-confusing-new-irs-guidance-says/619738/",
+        "summary": "<p>Cannabis operators that owe past-year federal taxes under Internal Revenue Code Section 280E still owe even after medical marijuana rescheduling, t..."
     },
     {
         "source": "MJBizDaily",
@@ -63,13 +70,6 @@
         "summary": "<p>Virginia cannabis regulators have scaled back the number of retailers and large-scale cultivators that will be allowed to operate when adult-use ma..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "Massachusetts advances sweeping changes to cannabis regulations",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/massachusetts-advances-sweeping-changes-to-cannabis-regulations/619695/",
-        "summary": "<p>If the draft rules are approved, a medical dispensary license would de-verticalize treatment centers and allow out-of-state residents to become pat..."
-    },
-    {
         "source": "yahoo.com/news Top Stories",
         "title": "Luigi Mangione sentenced to more than 35 years for the killing of UnitedHealthcare CEO",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
@@ -78,10 +78,17 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "Rubio opens door to deporting thousands of Somali refugees without green cards",
+        "image": "https://media.zenfs.com/en/ap.org/9602d06a854e28d459a8b0786ea9af28.jpg",
+        "link": "https://www.yahoo.com/news/us/articles/rubio-determines-somali-refugees-without-000329584.html",
+        "summary": "<p>WASHINGTON (AP) \u2014 Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired perma..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Soldier who helped capture Maduro and won $400,000 in bets convicted of wire fraud",
-        "image": "https://media.zenfs.com/en/ap.org/b14f34612665b1515a44cdd3a679e86f.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/us-soldier-convicted-wire-fraud-224253643.html",
-        "summary": "<p>NEW YORK (AP) \u2014 An Army soldier on the team that captured ex-Venezuelan President Nicol\u00e1s Maduro has been convicted of wire fraud in a case involvi..."
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.cbsnews.com/news/gannon-ken-van-dyke-maduro-polymarket-wire-fraud/",
+        "summary": "<p></p><p></p><p>A U.S. Army soldier on the team that <a href=\"https://www.cbsnews.com/live-updates/venezuela-us-military-strikes-maduro-trump/?ftag=Y..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -92,17 +99,24 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "FAA whistleblower says AI air traffic management system endangers the public",
-        "image": "https://media.zenfs.com/en/united_press_international_articles_356/c7a51724916863382b6f9227cf15b2b6.jpg_up.jpg",
-        "link": "https://www.upi.com/Top_News/US/2026/12/18/faa-AI-air-traffic-system-risks/7461797634988/",
-        "summary": "<figure>\n<img alt=\"UPI\" src=\"https://media.zenfs.com/en/united_press_international_articles_356/c7a51724916863382b6f9227cf15b2b6.jpg_up.jpg\" />\n<figca..."
+        "title": "Court orders Trump admin to reinstate billions in green grants cut from Democratic states",
+        "image": "https://media.zenfs.com/en/the_hill_articles_341/a1995d560c24afed71ff0fa66b47f48c.jpg_up.jpg",
+        "link": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/",
+        "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/a1995d560c24afed71ff0fa66b47f48c.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
-        "image": "https://media.zenfs.com/en/reuters.com/df7c0aaecbc07010e1f451cbda9148b2.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/articles/trump-threatens-pull-troops-south-215211063.html",
-        "summary": "<p>By Gram Slattery </p> <p>  Dec 18 (Reuters) - President Donald Trump threatened on Friday to withdraw US \u200ctroops from South Korea unless Seoul pays..."
+        "source": "Deutsche Welle",
+        "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sust..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket...."
     },
     {
         "source": "Deutsche Welle",
@@ -113,9 +127,9 @@
     },
     {
         "source": "Deutsche Welle",
-        "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+        "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+        "link": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration ..."
     },
     {
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher L..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Ho..."
     }
 ]
