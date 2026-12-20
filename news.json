@@ -85,24 +85,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Senate fails to advance $1 trillion defense bill, putting 65-year streak at risk",
-        "image": "https://media.zenfs.com/en/ap.org/60682e4893ca26c04e2f196ec9b133c0.jpg",
-        "link": "https://www.yahoo.com/news/politics/articles/defense-bill-fails-advance-despite-092421297.html",
-        "summary": "<p>WASHINGTON (AP) \u2014 The Senate failed to advance an estimated $1 trillion <a href=\"https://apnews.com/article/ndaa-defense-budget-military-trump-hegs..."
+        "title": "Pay raises for U.S. troops are in limbo after $1.15 trillion defense bill stalls",
+        "image": "https://media.zenfs.com/en/us.abcnews.go.com/ae1fcb8d41d3f14e67e952b923e2a65d.jpg",
+        "link": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
+        "summary": "<div><p>Senator Jack Reed (D-R.I.), who broke from his party and voted with Republicans to advance the National Defense Authorization Act (NDAA) early..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Tim Scott says he's unsure Howard Lutnick gave 'the whole truth' at chip hearing",
-        "image": "https://media.zenfs.com/en/nbc_news_122/24618168a29263ab4c8f3421c21d3b16.jpg",
-        "link": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
-        "summary": "<figure><img alt=\"Tim Scott speaks (NBC News)\" height=\"1007\" src=\"https://media.zenfs.com/en/nbc_news_122/24618168a29263ab4c8f3421c21d3b16.jpg\" width=..."
+        "title": "A new rule bans sexual relations between senators and staff",
+        "image": "https://media.zenfs.com/en/ap.org/d60a9aa592ab980a6fe1257d4c880367.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/rule-bans-sexual-relations-between-094207580.html",
+        "summary": "<p>WASHINGTON (AP) \u2014 The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the ..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Senate passes bipartisan bill to restrict AI chip sales to China",
+        "title": "Vance hears jeers and gets heckled at Turning Point USA event",
+        "image": "https://media.zenfs.com/en/reuters.com/7dfb81e18b00d36e95fe87942b0d37ba.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/articles/vance-tests-2028-message-young-110446795.html",
+        "summary": "<p>By Nathan Layne and Gram Slattery </p> <p>  PHOENIX, Dec 19 (Reuters) - Vice President JD Vance faced repeated heckling and scattered boos as he ad..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Serbia to seek international help over arms factory blast",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html",
-        "summary": "<p style=\"text-align: left;\">The US Senate early Sunday voted through a package of export control bills in an expedited, bipartisan push, sending the ..."
+        "link": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US i..."
     },
     {
         "source": "Deutsche Welle",
@@ -131,12 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no ..."
     }
 ]
