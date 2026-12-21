@@ -71,6 +71,13 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "GOP-controlled Senate heads home without passing key defense bill",
+        "image": "https://media.zenfs.com/en/usa_today_news_641/c7382383b1ec7195cb239e56f6bea0b2.jpg",
+        "link": "https://www.usatoday.com/story/news/politics/2026/12/20/senate-congress-pentagon-policy-bill-hegseth/93298235007/",
+        "summary": "<p>WASHINGTON \u2212 The Senate left Washington for the year without passing a crucial Pentagon policy bill after the White House and lawmakers failed to r..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Bipartisan health care bill with a pay boost for doctors passes at the 11th hour",
         "image": "https://media.zenfs.com/en/politico_453/8c59cbb0fb65b4a01a7a44731e1ce4d8.jpg",
         "link": "https://www.politico.com/news/2026/12/20/bipartisan-health-bill-doctors-pbms-biosimilars-01222187",
@@ -85,24 +92,24 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Pay raises for U.S. troops are in limbo after $1.15 trillion defense bill stalls",
-        "image": "https://media.zenfs.com/en/us.abcnews.go.com/ae1fcb8d41d3f14e67e952b923e2a65d.jpg",
-        "link": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
-        "summary": "<div><p>Senator Jack Reed (D-R.I.), who broke from his party and voted with Republicans to advance the National Defense Authorization Act (NDAA) early..."
+        "title": "The little-known lever the Trump admin is using to reshape law and medical schools",
+        "image": "https://media.zenfs.com/en/la_times_articles_853/c533a6aa944bf0369fc2d3e9ff5cc613.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/college-accreditation-trumps-secret-weapon-110000881.html",
+        "summary": "<figure><img alt=\"President Donald Trump answers questions during a press conference\" height=\"560\" src=\"https://media.zenfs.com/en/la_times_articles_8..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "A new rule bans sexual relations between senators and staff",
-        "image": "https://media.zenfs.com/en/ap.org/d60a9aa592ab980a6fe1257d4c880367.jpg",
-        "link": "https://www.yahoo.com/news/politics/articles/rule-bans-sexual-relations-between-094207580.html",
-        "summary": "<p>WASHINGTON (AP) \u2014 The Senate unanimously approved a rules change early Sunday that would prohibit sexual relations between senators and staff, the ..."
+        "title": "California Highway Patrol officer, 23, killed after Tesla strikes him on highway",
+        "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/da87bc8bdcb736b99b1c3a43a48cc77b.jpg_up.jpg",
+        "link": "https://www.sfchronicle.com/bayarea/article/chp-officer-killed-pittsburg-22590488.php?utm_medium=referral&utm_campaign=yahoo_syndication",
+        "summary": "<figure>\n<img src=\"https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/b2b3291d7b3c4f1df74874b664ef7555.jpg\" />\n<figcaption>\n   Karson Wheel..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Vance hears jeers and gets heckled at Turning Point USA event",
-        "image": "https://media.zenfs.com/en/reuters.com/7dfb81e18b00d36e95fe87942b0d37ba.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/articles/vance-tests-2028-message-young-110446795.html",
-        "summary": "<p>By Nathan Layne and Gram Slattery </p> <p>  PHOENIX, Dec 19 (Reuters) - Vice President JD Vance faced repeated heckling and scattered boos as he ad..."
+        "source": "Deutsche Welle",
+        "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Seven others were wounded when gunmen opened fire in western Colombia. President Abelardo de la Espriella has been hit with a wave of violence since t..."
     },
     {
         "source": "Deutsche Welle",
@@ -131,12 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end o..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot..."
     }
 ]
