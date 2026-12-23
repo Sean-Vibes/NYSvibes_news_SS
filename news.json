@@ -1,6 +1,20 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "Cannabis Can\u2019t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/cannabis-cant-build-a-sustainable-future-by-destroying-its-own-and-the-hemp-debate-shows-why-op-ed/",
+        "summary": "<p>&#8220;No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.&#8221..."
+    },
+    {
+        "source": "Marijuana Moment",
+        "title": "RFK Jr. Said There Are \u2018Forces\u2019 Trying To Keep Marijuana In Schedule I, Joe Rogan Recalls",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedule-i-joe-rogan-recalls/",
+        "summary": "<p>Joe Rogan says the Trump administration&#8217;s top health official has explained to him the &#8220;different forces&#8221; that are trying to keep..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "Hemp Farmers Can Keep Using Labs That Aren\u2019t DEA-Registered For Another Year, USDA Says, Citing \u2018Setbacks\u2019 For Cannabis Testing Facilities",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/hemp-farmers-can-keep-using-labs-that-arent-dea-registered-for-another-year-usda-says-citing-setbacks-for-cannabis-testing-facilities/",
@@ -19,20 +33,6 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/feds-announce-medicare-cannabis-coverage-plan-newsletter-december-23-2026/",
         "summary": "<p>DOJ complaint over big alcohol &#38; THC drinks; KS medical cannabis; UT interstate commerce bill; NH homegrow; Top DE marijuana regulator op-ed Su..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "DEA Won\u2019t Approve Any California Medical Marijuana Businesses For Rescheduling Protections Unless State Addresses Its Concerns, Officials Say",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/dea-wont-approve-any-california-medical-marijuana-businesses-for-rescheduling-protections-unless-state-addresses-its-concerns-officials-say/",
-        "summary": "<p>California officials say the Drug Enforcement Administration (DEA) told them it won&#8217;t grant federal registration and protections to any of th..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "Kansas Senate Has No \u2018Appetite\u2019 For Medical Marijuana, GOP Leader Says Despite Incoming Governor\u2019s Legalization Push",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/kansas-senate-has-no-appetite-for-medical-marijuana-gop-leader-says-despite-incoming-governors-legalization-push/",
-        "summary": "<p>The top Republican in the Kansas Senate says his chamber has no &#8220;appetite&#8221; to pass medical marijuana legislation\u2014a sign that a pro-lega..."
     },
     {
         "source": "MJBizDaily",
@@ -71,10 +71,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "New U.S. chip controls will be all but impossible to enforce, experts say",
-        "image": "https://media.zenfs.com/en/bbc_us_articles_995/c9234105138b1fdde7d7a8ff90aea2a1.jpg_up.jpg",
-        "link": "https://www.bbc.com/news/articles/cm200p74pq3eo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
-        "summary": "<figure>\n<img alt=\"Donald Trump enthusiastically shakes hands with Xi Jinping \" height=\"576\" src=\"https://media.zenfs.com/en/bbc_us_articles_995/c9234..."
+        "title": "Judge temporarily blocks Trump administration's effort to deport over 4,400 Somali refugees",
+        "image": "https://media.zenfs.com/en/reuters.com/c521fa606dac253b9cfa098b07a7b465.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/us/articles/us-judge-temporarily-blocks-trump-174628015.html",
+        "summary": "<p>By Nate Raymond </p> <p>  BOSTON, Dec 23 (Reuters) - A federal judge temporarily blocked US President Donald Trump's administration on Wednesday fr..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "State of emergency declared in N.J. as storms disrupt holiday travel for millions",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-forecast-travel-delays-day-by-day-155449677.html",
+        "summary": "<p style=\"text-align: left;\">A strong storm system now crossing the central U.S. will continue to bring heavy snow, strong winds, heavy rain and sever..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "China may restrict exports of critical minerals in response to U.S. chip bill",
+        "image": "https://media.zenfs.com/en/reuters.com/f72e87c54828086a36184d5a376ded93.jpg_up.jpg",
+        "link": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+        "summary": "<p>By Laurie Chen, Alexandra Alper and Fanny Potkin </p> <p>  BEIJING/WASHINGTON/SINGAPORE, Dec 23 (Reuters) - China is considering broad new rare ear..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Trump's Red Cross deal runs up against a promise Congress made generations ago",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/a0e90849-0f94-43b2-a405-7c16347d6f27",
+        "link": "https://washingtonpost.com/style/2026/12/23/how-trumps-red-cross-deal-conflicts-with-history-building/",
+        "summary": "<p style=\"text-align: left;\">When reviewing designs for the Red Cross building on 17th Street, dedicated in 1917, the Commission of Fine Arts celebrat..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -84,59 +105,38 @@
         "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/0e516a7ec9629d45f2a99afcf99dd6a6.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Storms in Texas kill at least 1 person as severe weather hits ahead of busy holiday travel",
-        "image": "https://media.zenfs.com/en/ap.org/f758e4b6c5c034c46abbdbf357cf6c15.jpg",
-        "link": "https://www.yahoo.com/news/weather-news/articles/severe-storms-threaten-snarl-holiday-170541566.html",
-        "summary": "<p>Severe winter storms that threatened <a href=\"https://apnews.com/article/holidays-travel-costs-airports-flights-ca88d441e98c88d4df925e8826545fec\">t..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump questions if admin can complete Red Cross building deal after blowback",
-        "image": "https://media.zenfs.com/en/cnn_articles_875/10981eaf066837e532f05323dca0008e.jpg_up.jpg",
-        "link": "https://www.cnn.com/2026/12/22/politics/red-cross-sale-trump-library-white-house",
-        "summary": "<figure><img alt=\"The American Red Cross national headquarters building in Washington, DC, on December 21. - Mandel Ngan/AFP/Getty Images\" height=\"540..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Israel's new prime minister warns Iran as Trump signals no rush to strike",
-        "image": "https://media.zenfs.com/en/afp.com/9eeee8662eb0be6c0a50e1c4022de0ff.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/israel-pm-warns-iran-trump-084550441.html",
-        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/9eeee8662eb0be6c0a50e1c4022de0ff.jpg_up.jpg\" /><figcaption>US President Donald Trump greets Israe..."
+        "source": "Deutsche Welle",
+        "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals a..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Can the US and China maintain their brittle truce in 2027?",
+        "title": "Spain to boycott Eurovision for second year in a row",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/can-the-us-and-china-maintain-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "US Democrats are set to push for more Taiwan support and curbs on chip exports as they take control of the Congress. While Donald Trump's political ca..."
+        "link": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Serbia's Student List nominates economics professor as prime minister",
+        "title": "Myanmar military announces Christmas ceasefire",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became..."
+        "link": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Lebanon: Hezbollah supporters block roads, light fires",
+        "title": "Pakistan's mineral ambitions hampered by division, violence",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during ..."
+        "link": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Germany: AfD hires ex-criminal in state Justice Ministry \u2014 reports",
+        "title": "DR Congo: Fighting threatens efforts to contain Ebola",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/germany-afd-hires-ex-criminal-in-state-justice-ministry-reports/live-80283642?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Felix Cassel, who hit protesters with his car in 2019, has reportedly been tapped as the Justice Ministry office chief in Saxony-Anhalt. DW has more...."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Spending Christmas alone: How loneliness affects us",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/spending-christmas-alone-how-loneliness-affects-us/a-80280976?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Being lonely is never easy, but it can be especially painful at Christmas. DW has been finding out how loneliness affects us, and what we can do about..."
+        "link": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "As Ebola spreads in eastern DR Congo, fighting is forcing families from their homes and blocking humanitarian access. The WHO is calling for truces to..."
     }
 ]
