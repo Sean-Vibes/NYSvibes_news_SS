@@ -36,6 +36,13 @@
     },
     {
         "source": "MJBizDaily",
+        "title": "Organigram, Aurora Cannabis shareholders approve $400 million deal",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://mjbizdaily.com/news/organigram-aurora-cannabis-shareholders-approve-400-million-deal/619835/",
+        "summary": "<p>Organigram shareholders approved the Aurora deal with 95.48% of votes cast on Wednesday. </p>\n<p><a href=\"https://mjbizdaily.com/news/organigram-au..."
+    },
+    {
+        "source": "MJBizDaily",
         "title": "DEA to deny federal marijuana registration to all California cannabis operators unless changes made",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://mjbizdaily.com/news/dea-to-deny-federal-marijuana-registration-to-all-california-cannabis-operators-unless-changes-made/619826/",
@@ -63,11 +70,11 @@
         "summary": "<p>In a new antitrust complaint filed Monday, a hemp company asked the Trump Justice Department to investigate whether alcohol giants violated antitru..."
     },
     {
-        "source": "MJBizDaily",
-        "title": "Ohio adult-use cannabis sales top $1 billion in 2026",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://mjbizdaily.com/news/ohio-adult-use-cannabis-sales-top-1-billion-in-2026/619793/",
-        "summary": "<p>A March law limited intoxicating hemp sales to licensed retailers, which logged $16.3 million in those sales.</p>\n<p><a href=\"https://mjbizdaily.co..."
+        "source": "yahoo.com/news Top Stories",
+        "title": "Cross-country storm threatens holiday travel with snow and heavy rain",
+        "image": "https://media.zenfs.com/en/cbs_news_897/7974460ff875dc860f35b0f240d1a146.jpg",
+        "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+        "summary": "<p></p><p></p><p>A significant cross-country storm is hitting during one of the busiest travel weeks of the year, bringing snow, strong winds, floodin..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -78,14 +85,14 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Cross-country storm delays thousands of flights 2 days before Christmas",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-forecast-travel-delays-day-by-day-155449677.html",
-        "summary": "<p style=\"text-align: left;\">A strong storm system now crossing the central U.S. will continue to bring heavy snow, strong winds, heavy rain and sever..."
+        "title": "Pentagon deliberates Cuba military options as signs of action multiply",
+        "image": "https://media.zenfs.com/en/the_hill_articles_341/98339154d7c055c44c5823715360b8c7.jpg_up.jpg",
+        "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
+        "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/98339154d7c055c44c5823715360b8c7.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "U.S. and China extend trade truce to July 10 with AI chip restrictions in limbo",
+        "title": "Trump announces surprise extension of China truce hours after trade war warning",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
         "summary": "<p style=\"text-align: left;\">The US and China have agreed to extend their current trade truce for another six months, President Trump and his team sai..."
@@ -98,11 +105,18 @@
         "summary": "<p>SpaceX admitted Wednesday that it restricted Ukraine\u2019s use of Starlink satellite services this fall \u2014 a move that crippled the country\u2019s defenses \u2014..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Judge temporarily blocks Trump administration's effort to deport over 4,400 Somali refugees",
-        "image": "https://media.zenfs.com/en/reuters.com/be8ca5a3a8bbfcaf8144de50507353cc.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/us-judge-temporarily-blocks-trump-174628015.html",
-        "summary": "<p>By Nate Raymond </p> <p>  BOSTON, Dec 23 (Reuters) - A federal judge temporarily blocked US President Donald Trump's administration on Wednesday fr..."
+        "source": "Deutsche Welle",
+        "title": "US, China extend trade truce by six months amid AI chip tensions",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Catherine Pollard sworn in as UN's first female interim leader",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The temporary appointment came after the world's most powerful nations failed to agree on a UN chief \u2060despite months \u2060of diplomatic negotiations...."
     },
     {
         "source": "Deutsche Welle",
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Ni..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "AfD remigration plans in Saxony-Anhalt: How far can they go?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/afd-remigration-plans-in-saxony-anhalt-how-far-can-they-go/a-80287642?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "In the German state of Saxony-Anhalt, the new far-right AfD government plans to set up a \"remigration coordination office.\" Not all of its proposals a..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Spain to boycott Eurovision for second year in a row",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/spain-to-boycott-eurovision-for-second-year-in-a-row/a-80288942?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Spain's public broadcaster announced it would not participate in the Eurovision Song Contest in 2027. The head of the broadcaster previously said such..."
     }
 ]
