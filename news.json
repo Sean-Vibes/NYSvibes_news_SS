@@ -1,6 +1,20 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "Federal Marijuana Rescheduling Has Been Followed By \u2018One Turn After Another On A Roller Coaster,\u2019 Top Missouri Cannabis Regulator Says",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
+        "summary": "<p>&#8220;By some measures, we have a very successful program, and that doesn&#8217;t mean it&#8217;s easy, particularly for the operators.&#8221; By ..."
+    },
+    {
+        "source": "Marijuana Moment",
+        "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
+        "summary": "<p>New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local store..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
@@ -19,20 +33,6 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/trump-signs-farm-bill-changing-hemp-crop-rules-as-industry-group-pledges-to-push-congress-for-technical-fix-to-drafting-error/",
         "summary": "<p>President Donald Trump has signed large-scale agricultural legislation into law that contains provisions aimed at reducing regulatory burdens for p..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "Cannabis Can\u2019t Build A Sustainable Future By Destroying Its Own, And The Hemp Debate Shows Why (Op-Ed)",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/cannabis-cant-build-a-sustainable-future-by-destroying-its-own-and-the-hemp-debate-shows-why-op-ed/",
-        "summary": "<p>&#8220;No segment of this industry is insulated from federal policy decisions. An attack on one part of this plant is an attack on all of us.&#8221..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "RFK Jr. Said There Are \u2018Forces\u2019 Trying To Keep Marijuana In Schedule I, Joe Rogan Recalls",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/rfk-jr-said-there-are-forces-trying-to-keep-marijuana-in-schedule-i-joe-rogan-recalls/",
-        "summary": "<p>Joe Rogan says the Trump administration&#8217;s top health official has explained to him the &#8220;different forces&#8221; that are trying to keep..."
     },
     {
         "source": "MJBizDaily",
@@ -71,38 +71,59 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Powerful storm threatens Christmas Eve travel as hundreds of flights are canceled",
+        "title": "Flight delays surpass 3,000 and cancellations top 470 as powerful storm continues",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.yahoo.com/news/weather-news/article/christmas-week-storm-threatens-travel-across-most-of-the-us-what-to-expect-day-by-day-102649398.html",
-        "summary": "<p style=\"text-align: left;\">A strong storm system moving across the U.S. is set to bring heavy snow, strong winds, heavy rain and severe thunderstorm..."
+        "summary": "<p style=\"text-align: left;\">A strong storm system is bringing heavy rain, snow, strong winds and severe thunderstorms to parts of the central and eas..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "White House reportedly opens back channel with Democrats after midterm losses",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/30f4f38c-4fce-493a-a36b-66f733a747b2",
-        "link": "https://washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/",
-        "summary": "<p style=\"text-align: left;\">White House Chief of Staff Stephen Miller has empowered a handful of West Wing staffers to back-channel with Democrats as..."
+        "title": "Trump says he will sign AI chip export bill amid fallout from Nvidia scandal",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/bdb8439a-6417-419b-a7b2-00133c39f881",
+        "link": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html",
+        "summary": "<p style=\"text-align: left;\">President Trump said Thursday that he will sign a bill tightening export controls on advanced AI chips, amid bipartisan c..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Trump signs $1.4 trillion farm bill that reaches far beyond the farm",
+        "title": "Republican Vivek Ramaswamy loaned himself $65.4 million in Ohio governor's race",
+        "image": "https://media.zenfs.com/en/the_hill_articles_341/9624aaeb71c9aed1f29f2d61cf91172d.jpg_up.jpg",
+        "link": "https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race/",
+        "summary": "<figure><img height=\"600\" src=\"https://media.zenfs.com/en/the_hill_articles_341/9624aaeb71c9aed1f29f2d61cf91172d.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "'Very bizarre': Ex-NYPD chief details Luigi Mangione's odd stop after CEO killing",
+        "image": "https://media.zenfs.com/en/fox_news_text_979/6746703b5cc24fe6f22178d67b6de521.png",
+        "link": "https://www.foxnews.com/us/luigi-mangione-bizarre-stop-private-airport-ceo-assassination-former-nypd-official-reveals",
+        "summary": "<p>A former high-ranking police official revealed that <a href=\"https://foxnews.com/category/us/luigi-mangione\" target=\"_blank\">Luigi Mangione</a> all..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "The Catholic Church is moving on AI regulation. So are its top universities and hospitals.",
+        "image": "https://media.zenfs.com/en/politico_453/3463f22a956a5323fef08aa3b49998a8.jpg",
+        "link": "https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063",
+        "summary": "<p>Top Catholic universities and hospital systems are racing to adopt artificial intelligence regulations as the Catholic Church in the U.S. prepares ..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.yahoo.com/news/us/article/the-farm-bill-will-delay-major-changes-to-snap-until-2029-experts-warn-the-hurdles-for-recipients-arent-going-away-155417324.html",
-        "summary": "<p style=\"text-align: left;\">President Trump signed a five-year farm bill Wednesday that aims to bolster the federal safety net for farmers and delay ..."
+        "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Russia's Vladimir Putin said both sides were observing the truce, while Ukraine's Volodymyr Zelenskyy spoke of \"calm\" on the front line. Two other cea..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Pentagon deliberates Cuba military options as signs of action multiply",
-        "image": "https://media.zenfs.com/en/the_hill_articles_341/98339154d7c055c44c5823715360b8c7.jpg_up.jpg",
-        "link": "https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options/",
-        "summary": "<figure><img height=\"506\" src=\"https://media.zenfs.com/en/the_hill_articles_341/98339154d7c055c44c5823715360b8c7.jpg_up.jpg\" width=\"900\" /></figure>\n<..."
+        "source": "Deutsche Welle",
+        "title": "Why the AfD wants to unravel the COVID debate again",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry \u2014 and wants to name names. The government's handling of the pandem..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump's failed redistricting push in Indiana may have helped Democrats",
-        "image": "https://media.zenfs.com/en/cbs_news_897/f4728290ec3acb4b279db18d9acfa555.jpg",
-        "link": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
-        "summary": "<p></p><p></p><p>Republican Indiana state Sen. Spencer Deery said he thought it would be &quot;politically really dumb&quot; to <a href=\"https://www.c..."
+        "source": "Deutsche Welle",
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal...."
     },
     {
         "source": "Deutsche Welle",
@@ -117,26 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan rema..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A suicide bomber blew himself up among mourners attending a funeral in the restive Khyber-Pakhtunkhwa province in northwestern Pakistan, in one of the..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Why are Iran's top universities slipping in the rankings?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with I..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A teenager was arrested after \"trainsurfing\" on a high-speed ICE train between two German cities. Police warned that such activities are not only ille..."
     }
 ]
