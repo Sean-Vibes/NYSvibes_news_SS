@@ -71,6 +71,20 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "Trump warns that Cuba will not be allowed to pose 'even a small threat' to U.S.",
+        "image": "https://media.zenfs.com/en/palm_beach_post_natl_articles_437/76310886a56398b7e469b8341815ad2b.jpg",
+        "link": "https://www.palmbeachpost.com/story/news/trump/2026/12/24/trump-issues-new-warning-to-cuba-after-christmas-calls-to-children/93360427007/",
+        "summary": "<div><p><a href=\"https://www.palmbeachpost.com/story/news/trump/2026/12/23/trump-at-mar-a-lago-signs-massive-farm-bill-for-farmers-ranchers/9336032300..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "China threatens retaliation as Trump says he'll sign AI chip export control bill",
+        "image": "https://media.zenfs.com/en/reuters.com/8e8da0f9578654fdc66be8628f8e9f64.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+        "summary": "<p>By Courtney Rozen and Anhata Rooprai </p> <p>  Dec 24 (Reuters) - US President Donald Trump said on Thursday he would sign legislation tightening r..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Christmas storm that killed 5 in Minnesota and Texas hits the East Coast",
         "image": "https://media.zenfs.com/en/fox_weather_articles_483/c198d6ae65f1bf788d001f3ba97810af.jpg_up.jpg",
         "link": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding",
@@ -91,18 +105,18 @@
         "summary": "<div><p>The government must restore the names of thousands of <a dir=\"ltr\" href=\"https://abcnews.com/US/trump-administration-opens-new-ice-facility-fa..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Prosecutors push for stricter rules in Lindsay Clancy retrial",
-        "image": "https://media.zenfs.com/en/usa_today_news_641/96664572dd01822d5b0e2acb9201de07.jpg",
-        "link": "https://www.usatoday.com/story/news/crime/2026/12/24/lindsay-clancy-retrial-prosecutors-livestream-ban/93372171007/",
-        "summary": "<p><em>This story contains mention of suicide. If you are at risk of suicide, please stop here and contact</em> <a href=\"https://988lifeline.org/\"><em..."
+        "source": "Deutsche Welle",
+        "title": "Trump doesn't rule out US military action against Cuba",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Cuban President Miguel Diaz-Canel warns of a fierce response to any attack, while Trump says he considers that Cuba cannot possess weapons that threat..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Santa Claus is coming to town! How to follow his journey with NORAD's radar.",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-norad-santa-tracker_6544.jpg",
-        "link": "https://www.yahoo.com/news/us/article/santa-claus-is-coming-to-town--and-hell-be-on-norads-radar-heres-how-to-track-his-2026-christmas-eve-flight-202136071.html",
-        "summary": "<p style=\"text-align: left;\">One night each year, the military organization responsible for defending North American airspace turns its attention to a..."
+        "source": "Deutsche Welle",
+        "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The airport, once Libya's main aviation hub, had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of lon..."
     },
     {
         "source": "Deutsche Welle",
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "The new far-right government in Saxony-Anhalt is planning yet another COVID inquiry \u2014 and wants to name names. The government's handling of the pandem..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A Dutch court ruled that the AI-powered, camera-equipped glasses threaten to violate people's privacy. The US tech giant says it will appeal...."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "India and Pakistan close 2026 with old rows, new accusations",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threateni..."
     }
 ]
