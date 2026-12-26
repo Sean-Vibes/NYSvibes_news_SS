@@ -71,17 +71,17 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "'Why would it be Russia?' Trump says deadly Serbia blasts could have been accidental.",
-        "image": "https://media.zenfs.com/en/nbc_news_122/c766b6cdb8096263ba27dd9a55e180e8.gif",
-        "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
-        "summary": "<figure><img alt=\"Serbia Blast (Djordje Kostic / AP)\" height=\"2136\" src=\"https://media.zenfs.com/en/nbc_news_122/39cf0cd2403815fd6974408eeeaadd0f.jpg\"..."
+        "title": "Kyiv's mayor says Russia hit capital with missiles after the ceasefire ended",
+        "image": "https://media.zenfs.com/en/cbs_news_897/9d4adf220710588030f9cb7eb7611581.jpg_up.jpg",
+        "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+        "summary": "<p></p><p></p><p>Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day <a href=\"https://www.cb..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Finland says object it shot down it its airspace was likely a Russian cruise missile",
-        "image": "https://media.zenfs.com/en/reuters.com/27af88db5e504170c8f90a4ab78b08f5.jpg_up.jpg",
-        "link": "https://uk.news.yahoo.com/finlands-president-says-object-shot-105840901.html",
-        "summary": "<p>By Essi Lehto </p> <p>  HELSINKI, Dec 25 (Reuters) - Finland said on Friday that an object it shot down in its airspace two days ago was &quot;high..."
+        "title": "China warns of 'chaos' if Trump signs chip exports bill, 2 days after trade truce extension",
+        "image": "https://media.zenfs.com/en/axios_527/af7699ddc9233bdaabe3c6a3e864c0e6.jpg",
+        "link": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+        "summary": "<figure><img alt=\"China's Xi Jinping and President Trump at the G20 in Florida. Photo; Oli Scarff - WPA Pool/Getty Images\" src=\"https://media.zenfs.co..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -92,17 +92,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Rocks and dirt bury every lane of Pacific Coast Highway north of Malibu, Calif.",
-        "image": "https://media.zenfs.com/en/la_times_articles_853/4da73c4385e9265f7dd16f87222c1908.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/weather-news/articles/landslide-shuts-down-pacific-coast-175707213.html",
-        "summary": "<figure><img alt=\"Igor Akinshin stands at a landslide that has forced the indefinite closure of the Pacific Coast Highway.\" height=\"560\" src=\"https://..."
+        "title": "As Florida's temperature dips, falling iguanas are in the forecast",
+        "image": "https://media.zenfs.com/en/usa_today_news_641/2dddb07436437cb95ac0e4117b59de22.jpg_up.jpg",
+        "link": "https://www.usatoday.com/story/news/weather/2026/12/25/florida-christmas-forecast-falling-iguanas/93379085007/",
+        "summary": "<p>Florida's iguanas are in for a rough night.</p>\n<p>A Christmas cold snap is in progress in the Sunshine State, with temperatures expected to dip be..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "King Charles warns against letting tech 'eclipse' humanity in Christmas message",
-        "image": "https://media.zenfs.com/en/afp.com/1d7cd860274023e252d7211a3c8b098e.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/world/articles/king-charles-iii-says-technology-172013067.html",
-        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/1d7cd860274023e252d7211a3c8b098e.jpg_up.jpg\" /><figcaption>Charles delivered his annual Christmas..."
+        "title": "Cruise ship passenger films a U.S. warship off Cuba as tensions rise",
+        "image": "https://media.zenfs.com/en/reuters.com/746a5e05f03a1db2ca475f7103f2409b.jpg",
+        "link": "https://www.yahoo.com/news/articles/us-warship-spotted-off-cuba-011416091.html",
+        "summary": "<p>By Alejandro Gael Montiel  and Leila  Miller </p> <p>  BUENOS AIRES, Dec 25 (Reuters) - The US navy warship Hershel &quot;Woody&quot; Williams was ..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "An explosion at a rat-hole coal mine in Meghalaya has killed at least eight workers, putting India's illegal coal mining practices under scrutiny agai..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Ecuador floods and landslides kill at least 17",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people...."
     },
     {
         "source": "Deutsche Welle",
@@ -124,19 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Finland downed suspected Russian cruise missile, Stubb says",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Finland summoned Russia\u2019s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a..."
     }
 ]
