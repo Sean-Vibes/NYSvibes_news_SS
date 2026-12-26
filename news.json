@@ -78,6 +78,13 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "U.S. Navy warship spotted off Cuba as military plans drills near Guant\u00e1namo Bay",
+        "image": "https://media.zenfs.com/en/us.abcnews.go.com/80840176668a4596fd0a82ec2f38395f.jpg",
+        "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+        "summary": "<div><p>A U.S. Navy warship was seen sailing toward Cuba this week, as the Trump administration and the Pentagon have been increasingly discussing pos..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Forecasters warn of a 'nasty nor'easter' just days after Christmas storm",
         "image": "https://media.zenfs.com/en/accuweather_articles_339/a863615f32051145b54382035e77d843.jpg_up.jpg",
         "link": "https://www.yahoo.com/news/weather-news/articles/nasty-noreaster-unleash-wind-driven-185057664.html",
@@ -92,17 +99,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "She sold her likeness to an AI firm \u2014 then watched her bot go viral",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/maxresdefault_5955.jpg",
-        "link": "https://washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
-        "summary": "<p style=\"text-align: left;\">As more people turn to chatbots for everything from health advice to emotional support, some companies are giving artific..."
+        "title": "JonBen\u00e9t Ramsey 'would be thirty-six today,' family says on 30th anniversary",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-jonbent-case_1130.jpg",
+        "link": "https://www.yahoo.com/news/us/article/what-happened-to-jonbenet-ramsey-where-her-unsolved-killing-stands-30-years-later-161809348.html",
+        "summary": "<p style=\"text-align: left;\">Saturday marks 30 years since 6-year-old JonBen\u00e9t Ramsey was found dead in the basement of her family's home in Boulder, ..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Putin reportedly orders Russia's 2nd-largest military draft in a decade",
-        "image": "https://media.zenfs.com/en/fox_news_text_979/4570fc18792fde913c256e6ef94b85d0.jpg",
-        "link": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
-        "summary": "<p>Russian President <a href=\"https://foxnews.com/category/world/personalities/vladimir-putin\" target=\"_blank\">Vladimir Putin</a> signed a decree Frid..."
+        "source": "Deutsche Welle",
+        "title": "Syrian mother and toddler daughter deported from Germany",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an inter..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Nigeria: At least 20 women killed in second Christmas stampede",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nige..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Mada Masr case puts press freedom on trial in Egypt",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian au..."
     },
     {
         "source": "Deutsche Welle",
@@ -117,26 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating s..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Mada Masr case in Egypt puts independent journalism on trial",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian au..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these p..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Fact check: Did you fall for these viral fakes in 2026?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in ..."
     }
 ]
