@@ -1,6 +1,20 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "White House Office Overseeing War On Drugs Still Isn\u2019t Meeting Legal Requirements To Measure Effectiveness Of Its Efforts, Federal Watchdog Says",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/white-house-office-overseeing-war-on-drugs-still-isnt-meeting-legal-requirements-to-measure-effectiveness-of-its-efforts-federal-watchdog-says/",
+        "summary": "<p>&#8220;It&#8217;s just inexcusable that they still don&#8217;t even have measurements and targets for some of the goals that have been set in statu..."
+    },
+    {
+        "source": "Marijuana Moment",
+        "title": "New Hampshire Medical Marijuana Businesses Could Trade Across State And National Borders Under New Bill",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/new-hampshire-medical-marijuana-businesses-could-trade-across-state-and-national-borders-under-new-bill/",
+        "summary": "<p>A New Hampshire lawmaker filed a bill to let the state&#8217;s medical marijuana businesses buy and sell cannabis across state lines and internatio..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "Researchers Are On Track To Publish A Record Number Of Marijuana Studies This Year, NORML Analysis Shows",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
@@ -19,20 +33,6 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/federal-marijuana-rescheduling-has-been-followed-by-one-turn-after-another-on-a-roller-coaster-top-missouri-cannabis-regulator-says/",
         "summary": "<p>&#8220;By some measures, we have a very successful program, and that doesn&#8217;t mean it&#8217;s easy, particularly for the operators.&#8221; By ..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "New Yorkers Could Get $50 Rewards For Narcing On Stores Selling Hemp THC Drinks Illegally Under New Bill",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/new-yorkers-could-get-50-rewards-for-narcing-on-stores-selling-hemp-thc-drinks-illegally-under-new-bill/",
-        "summary": "<p>New Yorkers could collect rewards of up to $50 for sending state marijuana regulators photos of hemp THC drinks being sold illegally at local store..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "9 In 10 Virginia Medical Marijuana Patients Say It Reduces Their Need For Prescription Pain Drugs, But Most Say It Costs Too Much, State Survey Finds",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/9-in-10-virginia-medical-marijuana-patients-say-it-reduces-their-need-for-prescription-pain-drugs-but-most-say-it-costs-too-much-state-survey-finds/",
-        "summary": "<p>Nearly all medical marijuana patients who took a new Virginia government survey say cannabis improves their conditions, and about nine in 10 say it..."
     },
     {
         "source": "MJBizDaily",
@@ -71,17 +71,31 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Kyiv's mayor says Russia hit capital with missiles after the ceasefire ended",
-        "image": "https://media.zenfs.com/en/cbs_news_897/9d4adf220710588030f9cb7eb7611581.jpg_up.jpg",
-        "link": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-        "summary": "<p></p><p></p><p>Russia launched a missile attack on the Ukrainian capital of Kyiv which killed one person, injured 13 others and left parts of the ci..."
+        "title": "Russian missiles hit Kyiv after Christmas truce ends, killing 1, hospitalizing 13",
+        "image": "https://media.zenfs.com/en/ap.org/07b6acfb43c26d6bb19d82a3d9cc53e2.jpg",
+        "link": "https://www.yahoo.com/news/world/articles/russia-hits-kyiv-missiles-christmas-083247808.html",
+        "summary": "<p>KYIV, Ukraine (AP) \u2014 Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrain..."
     },
     {
         "source": "yahoo.com/news Top Stories",
         "title": "Forecasters warn of a 'nasty nor'easter' just days after Christmas storm",
-        "image": "https://media.zenfs.com/en/accuweather_articles_339/7cab79509484bf3439ab8481747098b9.jpg_up.jpg",
+        "image": "https://media.zenfs.com/en/accuweather_articles_339/a863615f32051145b54382035e77d843.jpg_up.jpg",
         "link": "https://www.yahoo.com/news/weather-news/articles/nasty-noreaster-unleash-wind-driven-185057664.html",
         "summary": "<p>A rapidly strengthening storm will threaten the mid-Atlantic and New England with flooding, heavy snow and damaging winds from Sunday night into Tu..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
+        "image": "https://media.zenfs.com/en/washington_post_articles_265/8c3b621cdb9a928892201a618e054324.jpg",
+        "link": "https://washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
+        "summary": "<p>The Pentagon is struggling to manage ballooning personnel costs tied to an uptick in military recruiting - compounding the immense financial pressu..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "She sold her likeness to an AI firm \u2014 then watched her bot go viral",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/maxresdefault_5955.jpg",
+        "link": "https://washingtonpost.com/nation/2026/12/26/she-sold-her-likeness-an-ai-firm-then-watched-her-bot-go-viral/",
+        "summary": "<p style=\"text-align: left;\">As more people turn to chatbots for everything from health advice to emotional support, some companies are giving artific..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -91,52 +105,38 @@
         "summary": "<p>Russian President <a href=\"https://foxnews.com/category/world/personalities/vladimir-putin\" target=\"_blank\">Vladimir Putin</a> signed a decree Frid..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Kim Jong Un's teenage daughter hits the slopes as North Korea courts tourists",
-        "image": "https://media.zenfs.com/en/afp.com/cd6e2ea75e4c5dbff2facbc59eaaa342.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/world/articles/north-koreas-kim-opens-ski-033759397.html",
-        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/cd6e2ea75e4c5dbff2facbc59eaaa342.jpg_up.jpg\" /><figcaption>Kim Ju Ae, daughter of North Korean le..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump's 50% Canadian auto tariff is set for Jan. 1. Some insiders don't see it happening.",
-        "image": "https://media.zenfs.com/en/politico_453/2952c6fd5a1e6ca4b8f04fcab0c81fd2.jpg",
-        "link": "https://www.politico.com/news/2026/12/25/trump-faces-latest-deadline-in-canada-trade-war-01227124",
-        "summary": "<p>A week from Christmas Day, President Donald Trump has promised to hike tariffs on Canadian autos and auto parts in a move that U.S. industry leader..."
+        "source": "Deutsche Welle",
+        "title": "Two women killed in Riyadh as Yemen fighting escalates",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government force..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Far right in power: How Europe's parties compare to AfD",
+        "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government...."
+        "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating s..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+        "title": "Mada Masr case in Egypt puts independent journalism on trial",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province...."
+        "link": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian au..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Germany news: Avalanche warnings in place in Bavarian Alps",
+        "title": "Russians snap up new homes built on Ukraine 'graveyard'",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/germany-news-avalanche-warnings-in-place-in-bavarian-alps/live-80297313?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Several ski resorts in Germany issued warnings about avalanche danger levels because of heavy snowfall. Germany is also struggling to revive its indus..."
+        "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these p..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+        "title": "Fact check: Did you fall for these viral fakes in 2026?",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, inj..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers...."
+        "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in ..."
     }
 ]
