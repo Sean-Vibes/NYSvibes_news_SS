@@ -71,38 +71,59 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
+        "title": "Lawmakers from both parties warn Trump against military intervention in Cuba",
+        "image": "https://media.zenfs.com/en/politico_453/8158b6405e895fed08cdab9bc3fe11df.jpg",
+        "link": "https://www.politico.com/news/2026/12/26/lawmakers-warn-trump-cuba-01228109",
+        "summary": "<p>Lawmakers from both parties are warning against U.S. military action in Cuba amid signs that the Trump administration is considering an operation t..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "A 'nasty nor'easter' may become a bomb cyclone as it batters holiday travelers",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/8f89c68e-8de8-46a4-bec8-a1d51bfef7df",
+        "link": "https://www.yahoo.com/news/weather-news/article/a-nasty-noreaster-may-become-a-bomb-cyclone-as-it-batters-holiday-travelers-on-the-i-95-223548639.html",
+        "summary": "<p style=\"text-align: left;\">A powerful nor'easter is due to slam the Mid-Atlantic and New England on Sunday and Monday \u2014 just as post-Christmas trave..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
         "title": "Israeli protest turns violent as Gadi Eisenkot warns against incitement",
-        "image": "https://media.zenfs.com/en/ap.org/4a23625c437c36a99fb7ef177ece5819.jpg",
+        "image": "https://media.zenfs.com/en/ap.org/ec170d44541bdb2a4663fb1a22674b89.jpg",
         "link": "https://www.yahoo.com/news/world/articles/israeli-leader-warns-against-immediate-193607124.html",
         "summary": "<p>TEL AVIV, Israel (AP) \u2014 <a href=\"https://apnews.com/hub/israel\">Israeli</a> police reported \u201csevere violence\u201d as they struggled to calm a massive p..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Nor'easter threatens post-Christmas travel as 62 million people face flood alerts",
-        "image": "https://media.zenfs.com/en/nbc_news_122/ee40acd4ed338acfdd36fe1c21710794.jpg",
-        "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-        "summary": "<p>Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor\u2019easter threatens the ..."
+        "title": "Israeli military kills Hezbollah commander, group says",
+        "image": "https://media.zenfs.com/en/reuters.com/37ee64cfecf38455116ac8aaa9eac06e.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/articles/israeli-military-says-struck-senior-193702130.html",
+        "summary": "<p>Dec 27 (Reuters) - The Israeli military killed Hezbollah's military commander Abu Issa in a strike south of Beirut, the Iran-backed militants said ..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "U.S. Navy warship spotted off Cuba as military plans drills near Guant\u00e1namo Bay",
-        "image": "https://media.zenfs.com/en/us.abcnews.go.com/80840176668a4596fd0a82ec2f38395f.jpg",
-        "link": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-        "summary": "<div><p>A U.S. Navy warship was seen sailing toward Cuba this week, as the Trump administration and the Pentagon have been increasingly discussing pos..."
+        "title": "DOJ asks for new judge in lawsuit over Trump's D.C. projects",
+        "image": "https://media.zenfs.com/en/nbc_news_122/a3b90e13e4d404b2851353c315acb868.jpg",
+        "link": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+        "summary": "<figure><img alt=\"The Lincoln Memorial Promenade. (National Capital Planning Commission)\" height=\"1667\" src=\"https://media.zenfs.com/en/nbc_news_122/a..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
-        "image": "https://media.zenfs.com/en/afp.com/e7aa74d822a650c28412c6c4f58d2f17.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
-        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/e7aa74d822a650c28412c6c4f58d2f17.jpg_up.jpg\" /><figcaption>A crater in the courtyard of a damaged..."
+        "source": "Deutsche Welle",
+        "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death ..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Waves pound the Bay Area coast as king tides and heavy rain flood roads",
-        "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/a215bde7295f3a7d17dfd1d45caec6e3.jpg",
-        "link": "https://www.sfchronicle.com/weather/article/king-tides-waves-bay-area-22598130.php?utm_medium=referral&utm_campaign=yahoo_syndication",
-        "summary": "<figure>\n<img src=\"https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/ececa96deea787659ef6c31d33225e1f.jpg\" />\n<figcaption>\n   Kayakers pad..."
+        "source": "Deutsche Welle",
+        "title": "India news: Texas couple held over child sexual abuse",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the lat..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Cuba's president vows 'no surrender' as US tensions rise",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens milit..."
     },
     {
         "source": "Deutsche Welle",
@@ -117,26 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an inter..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Nigeria: At least 20 women killed in second Christmas stampede",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nige..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Mada Masr case puts press freedom on trial in Egypt",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian au..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "2 women killed in Riyadh as Yemen fighting escalates",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government force..."
     }
 ]
