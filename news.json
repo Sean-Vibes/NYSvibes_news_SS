@@ -71,10 +71,17 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Russian missiles hit Kyiv after Christmas truce ends, killing 1, hospitalizing 13",
-        "image": "https://media.zenfs.com/en/ap.org/07b6acfb43c26d6bb19d82a3d9cc53e2.jpg",
-        "link": "https://www.yahoo.com/news/world/articles/russia-hits-kyiv-missiles-christmas-083247808.html",
-        "summary": "<p>KYIV, Ukraine (AP) \u2014 Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrain..."
+        "title": "Israeli protest turns violent as Gadi Eisenkot warns against incitement",
+        "image": "https://media.zenfs.com/en/ap.org/4a23625c437c36a99fb7ef177ece5819.jpg",
+        "link": "https://www.yahoo.com/news/world/articles/israeli-leader-warns-against-immediate-193607124.html",
+        "summary": "<p>TEL AVIV, Israel (AP) \u2014 <a href=\"https://apnews.com/hub/israel\">Israeli</a> police reported \u201csevere violence\u201d as they struggled to calm a massive p..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Nor'easter threatens post-Christmas travel as 62 million people face flood alerts",
+        "image": "https://media.zenfs.com/en/nbc_news_122/ee40acd4ed338acfdd36fe1c21710794.jpg",
+        "link": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+        "summary": "<p>Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor\u2019easter threatens the ..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -85,30 +92,30 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Forecasters warn of a 'nasty nor'easter' just days after Christmas storm",
-        "image": "https://media.zenfs.com/en/accuweather_articles_339/a863615f32051145b54382035e77d843.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/weather-news/articles/nasty-noreaster-unleash-wind-driven-185057664.html",
-        "summary": "<p>A rapidly strengthening storm will threaten the mid-Atlantic and New England with flooding, heavy snow and damaging winds from Sunday night into Tu..."
+        "title": "Zelensky warns of massive Russian strike before New Year's as thousands lose heat",
+        "image": "https://media.zenfs.com/en/afp.com/e7aa74d822a650c28412c6c4f58d2f17.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/world/articles/ukraine-russia-report-violations-christmas-104642149.html",
+        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/e7aa74d822a650c28412c6c4f58d2f17.jpg_up.jpg\" /><figcaption>A crater in the courtyard of a damaged..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Hegseth touted a recruiting boom. Paying everyone is proving difficult.",
-        "image": "https://media.zenfs.com/en/washington_post_articles_265/8c3b621cdb9a928892201a618e054324.jpg",
-        "link": "https://washingtonpost.com/national-security/2026/12/28/hegseth-touted-recruiting-boom-paying-everyone-is-proving-difficult/",
-        "summary": "<p>The Pentagon is struggling to manage ballooning personnel costs tied to an uptick in military recruiting - compounding the immense financial pressu..."
-    },
-    {
-        "source": "yahoo.com/news Top Stories",
-        "title": "JonBen\u00e9t Ramsey 'would be thirty-six today,' family says on 30th anniversary",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/lead-jonbent-case_1130.jpg",
-        "link": "https://www.yahoo.com/news/us/article/what-happened-to-jonbenet-ramsey-where-her-unsolved-killing-stands-30-years-later-161809348.html",
-        "summary": "<p style=\"text-align: left;\">Saturday marks 30 years since 6-year-old JonBen\u00e9t Ramsey was found dead in the basement of her family's home in Boulder, ..."
+        "title": "Waves pound the Bay Area coast as king tides and heavy rain flood roads",
+        "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/a215bde7295f3a7d17dfd1d45caec6e3.jpg",
+        "link": "https://www.sfchronicle.com/weather/article/king-tides-waves-bay-area-22598130.php?utm_medium=referral&utm_campaign=yahoo_syndication",
+        "summary": "<figure>\n<img src=\"https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/ececa96deea787659ef6c31d33225e1f.jpg\" />\n<figcaption>\n   Kayakers pad..."
     },
     {
         "source": "Deutsche Welle",
-        "title": "Syrian mother and toddler daughter deported from Germany",
+        "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-xml-mrss",
+        "link": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Iran-backed Shiite militant group has been holding demonstrations for weeks to reverse Lebanese government decisions banning its \u200bmilitary activit..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "A woman and her four-year-old daughter had been detained at Munich Airport since November. The case has attracted national attention and even an inter..."
     },
     {
@@ -127,16 +134,9 @@
     },
     {
         "source": "Deutsche Welle",
-        "title": "Two women killed in Riyadh as Yemen fighting escalates",
+        "title": "2 women killed in Riyadh as Yemen fighting escalates",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
+        "link": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government force..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve. Overnight missile strikes have cut off the heating s..."
     }
 ]
