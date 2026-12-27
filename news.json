@@ -1,6 +1,13 @@
 [
     {
         "source": "Marijuana Moment",
+        "title": "The Federal Hemp Ban Is Already Disrupting Spring Planting Decisions, And Many Farmers May Abandon The Crop If Congress Doesn\u2019t Act (Op-Ed)",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.marijuanamoment.net/the-federal-hemp-ban-is-already-disrupting-spring-planting-decisions-and-many-farmers-may-abandon-the-crop-if-congress-doesnt-act-op-ed/",
+        "summary": "<p>&#8220;I firmly believe industrial hemp has a significant role to play in the future of American agriculture.&#8221; By Ben Watson via Daily Montan..."
+    },
+    {
+        "source": "Marijuana Moment",
         "title": "Michigan Governor Pledges To Sign Marijuana Testing Bill Aimed At Stopping THC \u2018Potency Inflation\u2019 Though New State-Run Lab",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/michigan-governor-pledges-to-sign-marijuana-testing-bill-aimed-at-stopping-thc-potency-inflation-though-new-state-run-lab/",
@@ -26,13 +33,6 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.marijuanamoment.net/researchers-are-on-track-to-publish-a-record-number-of-marijuana-studies-this-year-norml-analysis-shows/",
         "summary": "<p>For the sixth year in a row, researchers worldwide have published more than 4,000 scientific papers related to marijuana\u2014and they are on track to s..."
-    },
-    {
-        "source": "Marijuana Moment",
-        "title": "Hawaii Governor Issues Mass Pardon For Marijuana Possession And Other Low-Level Drug Convictions, Giving Relief To More Than 10,000 People",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.marijuanamoment.net/hawaii-governor-issues-mass-pardon-for-marijuana-possession-and-other-low-level-drug-convictions-giving-relief-to-more-than-10000-people/",
-        "summary": "<p>Hawaii&#8217;s governor has pardoned more than 10,000 people for low-level drug convictions dating back to the 1970s, including marijuana possessio..."
     },
     {
         "source": "MJBizDaily",
@@ -71,10 +71,17 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "U.S. moves at least 22 military tanker planes to Florida as Cuba tensions rise",
-        "image": "https://media.zenfs.com/en/afp.com/57cd6a46e1a972d753566a042c8ea73e.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/wave-us-military-aircraft-positioning-225404330.html",
-        "summary": "<figure><img src=\"https://media.zenfs.com/en/afp.com/57cd6a46e1a972d753566a042c8ea73e.jpg_up.jpg\" /><figcaption>KC-135R Stratotankers, like the one se..."
+        "title": "Lawmakers from both parties warn Trump against military action in Cuba",
+        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/8a73fdd5-31c7-4ed1-a4c8-aa4034d91fda",
+        "link": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html",
+        "summary": "<p style=\"text-align: left;\">Lawmakers of both parties are cautioning President Trump against taking military action against Cuba without Congress's c..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "100 people arrested, 74 injured in anti-government protests in Tel Aviv",
+        "image": "https://media.zenfs.com/en/cbs_news_897/f3e2e1a2876eb3e6bbbd26cc71c07b51.jpg",
+        "link": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+        "summary": "<p></p><p></p><p>Israeli police said Sunday they had arrested 100 people during protests that erupted in Tel Aviv against Prime Minister Gadi Eisenkot..."
     },
     {
         "source": "yahoo.com/news Top Stories",
@@ -85,24 +92,45 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "ICE hired 12,000 recruits. Now some are facing scrutiny from judges and prosecutors.",
+        "title": "Experts push back after Howard Lutnick mocks climate science as a 'religion'",
+        "image": "https://media.zenfs.com/en/usa_today_news_641/9930bca84e6a7e98dd9be023b1c8375c.jpg",
+        "link": "https://www.usatoday.com/story/news/nation/2026/12/27/lutnick-climate-science-video-backlash/93349578007/",
+        "summary": "<p>As cities on both coasts prepared for coastal flooding attributed in part to<a href=\"https://www.yahoo.com/news/weather-news/articles/full-moon-hig..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Trump seeks to ban Somalis from sending money from U.S. to Somalia",
+        "image": "https://media.zenfs.com/en/reuters.com/264627f5a00f063ef42caad3d3a82ce0.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/trump-seeks-ban-somalis-sending-172603046.html",
+        "summary": "<p>Dec 27 (Reuters) - US President Donald Trump posted on\u00a0Sunday that he would soon issue an executive \u200corder to ban remittances from the United State..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Are plastic-free coffee pods better for the planet or just marketing?",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://washingtonpost.com/immigration/2026/12/27/rushed-into-job-some-ice-recruits-made-unlawful-arrests-used-deadly-force/",
-        "summary": "<p style=\"text-align: left;\">One U.S. Immigration and Customs Enforcement officer was deemed &quot;simply not a credible witness&quot; by a federal ju..."
+        "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's clima..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Rare Arctic seabird dies after turning up on a NYC sidewalk following storm",
-        "image": "https://media.zenfs.com/en/fox_weather_articles_483/e8fca711353edc4c91a618da2984fbb3.png",
-        "link": "https://www.foxweather.com/earth-space/photo-rare-arctic-seabird-dies-new-york-city",
-        "summary": "<p><strong>NEW YORK \u2014</strong> A dovekie, a small Arctic seabird also known as a little auk, was found on a Brooklyn sidewalk following a powerful <a ..."
+        "source": "Deutsche Welle",
+        "title": "Serbia: Voting wraps up as country awaits new president",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race betw..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Most older Gen Zers don't own homes or have kids. They're still optimistic.",
-        "image": "https://media.zenfs.com/en/newsnation_articles_600/2856115cf5f9d4a3cc738f378918310d.jpg_up.jpg",
-        "link": "https://www.newsnationnow.com/business/your-money/gen-z-survey-30/",
-        "summary": "<figure><img height=\"600\" src=\"https://media.zenfs.com/en/newsnation_articles_600/2856115cf5f9d4a3cc738f378918310d.jpg_up.jpg\" width=\"900\" /></figure>..."
+        "source": "Deutsche Welle",
+        "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ba..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Cameroon: Many killed in Tiakola concert crush",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a ..."
     },
     {
         "source": "Deutsche Welle",
@@ -110,33 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in No..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Victims were recorded in two separate incidents related to the extreme weather in Srinagar. This comes at a time when tourists flock to the region for..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strik..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Serbia votes for president in shadow of factory blasts",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency...."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Four killed in helicopter crash in Nepal",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "A helicopter carrying equipment for a hydropower project crashed in Nepal's northern Dolakha district, killing all four people on board...."
     }
 ]
