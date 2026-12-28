@@ -78,31 +78,38 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "100 people arrested, 74 injured in anti-government protests in Tel Aviv",
-        "image": "https://media.zenfs.com/en/cbs_news_897/f3e2e1a2876eb3e6bbbd26cc71c07b51.jpg",
-        "link": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-        "summary": "<p></p><p></p><p>Israeli police said Sunday they had arrested 100 people during protests that erupted in Tel Aviv against Prime Minister Gadi Eisenkot..."
+        "title": "Bipartisan export control bill can now become law \u2014 but without Trump's signature",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+        "summary": "<p style=\"text-align: left;\">President Trump said Sunday <a class=\"link\" href=\"https://x.com/RapidResponse47/status/2137299592291234123?Ow=Ashb-F_oy7V..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Nor'easter could 'explosively intensify,' bringing 65 mph gusts and flooding to I-95",
+        "title": "Getting married in Vegas is an American tradition \u2014 but fewer couples are embracing it",
+        "image": "https://media.zenfs.com/en/california_post_772/ef443e32d1292641241b519bb50bdf9d.jpg",
+        "link": "https://nypost.com/2026/12/27/us-news/las-vegas-weddings-plunge-as-struggling-economy-hits-2-2-billion-marriage-industry/",
+        "summary": "<img alt=\"An image collage containing 3 images, Image 1 shows An Elvis impersonator officiates a wedding as a groom in a black suit and a bride in a w..."
+    },
+    {
+        "source": "yahoo.com/news Top Stories",
+        "title": "Nor'easter could 'explosively intensify' with 60 million Americans on high alert",
         "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/8f89c68e-8de8-46a4-bec8-a1d51bfef7df",
-        "link": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-tonight-bringing-65-mph-gusts-and-flooding-to-i-95-153431529.html",
-        "summary": "<p style=\"text-align: left;\">The nor'easter is likely to strengthen quickly off the coast of North Carolina tonight before traveling up the Interstate..."
+        "link": "https://www.yahoo.com/news/weather-news/article/noreaster-could-explosively-intensify-into-bomb-cyclone-with-60-million-americans-on-high-alert-212922324.html",
+        "summary": "<p style=\"text-align: left;\">A nor'easter is likely to strengthen quickly off the coast of North Carolina tonight before traveling up the Interstate 9..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Experts push back after Howard Lutnick mocks climate science as a 'religion'",
-        "image": "https://media.zenfs.com/en/usa_today_news_641/9930bca84e6a7e98dd9be023b1c8375c.jpg",
-        "link": "https://www.usatoday.com/story/news/nation/2026/12/27/lutnick-climate-science-video-backlash/93349578007/",
-        "summary": "<p>As cities on both coasts prepared for coastal flooding attributed in part to<a href=\"https://www.yahoo.com/news/weather-news/articles/full-moon-hig..."
+        "title": "Jeffries says Democrats' first move will be reversing Trump's Medicaid cuts",
+        "image": "https://media.zenfs.com/en/politico_453/c06c57010e1317731d7e3da180c9cf1f.jpg",
+        "link": "https://www.politico.com/news/2026/12/27/medicaid-cuts-democrats-plan-jeffries-01228187",
+        "summary": "<p>Speaker-designate Hakeem Jeffries (D-N.Y.) announced Sunday that Democrats\u2019 first order of business in the new Congress will be to reverse Medicaid..."
     },
     {
-        "source": "yahoo.com/news Top Stories",
-        "title": "Trump seeks to ban Somalis from sending money from U.S. to Somalia",
-        "image": "https://media.zenfs.com/en/reuters.com/264627f5a00f063ef42caad3d3a82ce0.jpg_up.jpg",
-        "link": "https://www.yahoo.com/news/politics/articles/trump-seeks-ban-somalis-sending-172603046.html",
-        "summary": "<p>Dec 27 (Reuters) - US President Donald Trump posted on\u00a0Sunday that he would soon issue an executive \u200corder to ban remittances from the United State..."
+        "source": "Deutsche Welle",
+        "title": "Serbia's student movement declares victory in presidential election",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Kari..."
     },
     {
         "source": "Deutsche Welle",
@@ -110,13 +117,6 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's clima..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Serbia: Voting wraps up as country awaits new president",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Polls have closed in Serbia's presidential vote, with chemistry professor Radomir Saicic being the favorite to claim the post in a three-way race betw..."
     },
     {
         "source": "Deutsche Welle",
