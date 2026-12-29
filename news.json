@@ -71,38 +71,66 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Trump says Cuba posed a 'direct threat' to U.S. after ordering overnight strike",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.yahoo.com/news/politics/live/trump-says-he-ordered-us-to-launch-precision-strike-on-cuba-live-updates-143038679.html",
-        "summary": "<p style=\"text-align: left;\">The U.S. launched a &quot;precision strike&quot; against a military facility and naval shipyard in Cuba, President Trump ..."
+        "title": "Trump's Cuba strike is testing how far Republicans will follow him",
+        "image": "https://media.zenfs.com/en/ap.org/04680cd4c1259ff90dbb9fd8464b8bec.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/weakened-trump-tests-limits-republican-213056245.html",
+        "summary": "<p>WASHINGTON (AP) \u2014 President Donald Trump <a href=\"https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1\">decided to order mili..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Elizabeth Holmes's lawyers head to court Tuesday looking to vacate fraud conviction",
-        "image": "https://media.zenfs.com/en/us.abcnews.go.com/3d836b2dfd39053d0fe686c0f2d7dbef.jpg",
-        "link": "https://abcnews.com/US/lawyers-elizabeth-holmes-head-court-latest-attempt-throw/story?id=139223932",
-        "summary": "<div><p>Lawyers for disgraced Theranos founder Elizabeth Holmes are set to appear in a California courtroom on Tuesday\u00a0over her latest attempt to thro..."
+        "title": "In Miami, joy over Trump's Cuba strikes mixes with fear of what's to come",
+        "image": "https://media.zenfs.com/en/nbc_news_122/43dc809668b56845485a7747c4350193.jpg",
+        "link": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783",
+        "summary": "<p>MIAMI \u2014 Cuban exiles and their sons, daughters and grandchildren <a href=\"https://www.nbcmiami.com/news/local/hundreds-celebrate-us-strikes-on-cuba..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Drones cited in attack on Cuba pose little threat, experts say. 1 resembles a hobby item on eBay.",
+        "title": "Drones cited in Cuba attack pose little threat, experts say. 1 resembles a hobby item on eBay.",
         "image": "https://media.zenfs.com/en/la_times_articles_853/9980b93caab597acef42dc01a757da35.jpg_up.jpg",
         "link": "https://www.yahoo.com/news/us/articles/drones-cited-cuba-attack-pose-225528703.html",
         "summary": "<figure><img alt=\"Secretary of State Marco Rubio speaks at a press conference at Mar-a-Lago on Dec. 28, 2026\" height=\"560\" src=\"https://media.zenfs.co..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Man dies after weekend California Sikh temple shooting. No one is in custody, police say.",
-        "image": "https://media.zenfs.com/en/ap.org/ba5229de05bdcb40f755f9c09d8bc115.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/6-people-hospitalized-shooting-northern-043052337.html",
-        "summary": "<p>A shooting that killed a man and wounded five others at a Sikh temple in Northern California over the weekend was not motivated by \u201canti-religious ..."
+        "title": "Iran says no talks with U.S. unless sanctions lifted and naval blockade ended",
+        "image": "https://media.zenfs.com/en/reuters.com/9d4b681c4cf857f79d47ae4f3a3cefb5.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+        "summary": "<p>Dec 28 (Reuters) - Iran will not negotiate with the United States unless sanctions are lifted and a US naval blockade ends, Iran's Foreign Ministry..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Surprise snow? Nor'easter undergoes 'explosive intensification.'",
-        "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/8f89c68e-8de8-46a4-bec8-a1d51bfef7df",
-        "link": "https://www.yahoo.com/news/weather-news/article/bomb-cyclone-slams-east-coast-with-70-million-facing-high-winds-flooding-and-heavy-snowfall-163556048.html",
-        "summary": "<p style=\"text-align: left;\">An intensifying nor'easter that began pummeling the East Coast over the weekend became a bomb cyclone \u2014 a <a class=\"link\"..."
+        "title": "At least 3 people killed as nor'easter slams East Coast with snow and floods",
+        "image": "https://media.zenfs.com/en/washington_post_weather_984/a2685bbc486c46807a940e0115591cb8.jpg",
+        "link": "https://www.washingtonpost.com/weather/2026/12/28/heavy-rain-snow-high-winds-will-batter-northeast-through-day/",
+        "summary": "<p>A powerful storm system was battering the Mid-Atlantic with heavy rain Monday and was working its way into the Northeast in the evening. The strong..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Berlin: Police locate illegal pyrotechnics warehouse",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "More than 130 kilograms of explosives were found in a Berlin flat as Germany is getting ready for New Year's Eve. The majority of Germans would suppor..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "India news: Seven Naga men shot dead in Manipur",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more...."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Germany news: Several still missing after Leverkusen building collapse",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Rescuers are searching for several missing after an an apartment building in Leverkusen collapsed, killing at least two. The armed forces commissioner..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "US: Powerful storm kills several people on East Coast",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "More than 1,750 flights were canceled and nearly 700,000 homes and businesses were left without power as a powerful storm engulfed the US East Coast...."
     },
     {
         "source": "Deutsche Welle",
@@ -110,33 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fic..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Why South Korea's students have lost faith in another leader",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a ..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Why Cuba's economy is collapsing",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "Donald Trump's airstrikes on Cuba have drawn international condemnation and threaten to deepen an economic and humanitarian crisis already worsened by..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Four Hills Tournament: Women jump for the first time",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "\u200b\u200b\u200b\u200b\u200b\u200b\u200bThe 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are be..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Can Africa build its own humanoid robots?",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "From classrooms in Kenya to robotics labs in Ethiopia, humanoid robots are gaining ground in Africa. But as the technology advances, will Africa simpl..."
     }
 ]
