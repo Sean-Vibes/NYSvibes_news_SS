@@ -71,38 +71,59 @@
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Intel agencies brief Congress on Cuba\u2019s drone program, say it didn\u2019t assess imminent threat",
-        "image": "https://media.zenfs.com/en/ap.org/03f188906b027285f4c1b11a29f14d53.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/us-intel-agencies-brief-congress-153232629.html",
-        "summary": "<p>WASHINGTON (AP) \u2014 United States intelligence agencies told Congress on Friday that Cuba has been <a href=\"https://apnews.com/article/cuba-drones-mi..."
+        "title": "U.S. used 21,000-pound 'Mother of All Bombs' in Friday's strike for 1st time in Iran war",
+        "image": "https://media.zenfs.com/en/us.abcnews.go.com/8ccb8a471e45d28f5a71213a0aa6e257.jpg",
+        "link": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+        "summary": "<div><p>The U.S. and Israel launched renewed strikes on Iran on Friday, months into the conflict, with President Donald Trump describing it as a &quot..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "'Making a Murderer' subject gets life prison sentence commuted by Wisconsin governor",
-        "image": "https://media.zenfs.com/en/ap.org/ecb7b110105bfd3bcb911cdde8808604.jpg",
-        "link": "https://www.yahoo.com/news/us/articles/making-murderer-subject-gets-life-185737488.html",
-        "summary": "<p>MADISON, Wis. (AP) \u2014 Wisconsin Gov. Tony Evers on Friday commuted the life sentence of a man <a href=\"https://apnews.com/article/us-news-us-supreme..."
+        "title": "5 people hospitalized after JetBlue plane slides partly off Fort Lauderdale runway",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.yahoo.com/news/weather-news/articles/jetblue-plane-slides-off-runway-231849125.html",
+        "summary": "<p>A JetBlue plane with 141 people aboard slid down a Florida airport runway on its nose Friday after its front landing gear failed to deploy, authori..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "U.S. intelligence points to Chinese help for Cuba's drones and possible Russian ties",
-        "image": "https://media.zenfs.com/en/nbc_news_122/b09eee22b8de16fc87fa7375b9a804e6.jpg",
-        "link": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
-        "summary": "<p>WEST PALM BEACH, Fla. \u2013 Cuba has been developing a drone program since at least 2019 and has been relying on China and possibly Russia for componen..."
+        "title": "Democrats condemn Trump's new Iran strikes and outline plans to end the war",
+        "image": "https://media.zenfs.com/en/the_guardian_765/5634710e1a49da2070523b280900881e.jpg_up.jpg",
+        "link": "https://www.yahoo.com/news/politics/articles/democrats-denounce-latest-us-attack-001310057.html",
+        "summary": "<figure>\n<img src=\"https://media.zenfs.com/en/the_guardian_765/c25446b094d596d34c2803e213777c2d.jpg\" />\n<figcaption>\n<span>The incoming House speaker,..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "New Year's storm floods Southern California and brings a blizzard to the Sierra",
+        "title": "California storms force dams to open spillways for the first time in over 20 years",
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.usatoday.com/story/news/weather/2027/01/01/california-storm-new-years-day-flooding-rain-updates--live/93442680007/",
-        "summary": "<p>Storms sweeping through <a href=\"https://www.yahoo.com/news/weather-news/articles/stormy-january-ahead-el-ni-132356441.html\">Southern California</a..."
+        "summary": "<p>A relentless onslaught from the Pacific pounded California with rain, high winds and snow on New Year's Day, delaying <a href=\"https://www.yahoo.co..."
     },
     {
         "source": "yahoo.com/news Top Stories",
-        "title": "Iran's military chief says revenge for killing of Supreme Leader Khamenei is 'certain'",
-        "image": "https://media.zenfs.com/en/fox_news_text_979/f5d7412448e6ac93ac8c0c033e28cf71.jpg",
-        "link": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
-        "summary": "<p><a href=\"https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory\" target=\"_blank\">Iran'..."
+        "title": "Man charged in New York City truck explosion that injured 8 people, sources say",
+        "image": "https://media.zenfs.com/en/cbs_news_897/385aa7570ea7ce4c8c411f78f381fe21.jpg",
+        "link": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+        "summary": "<p></p><p></p><p>A New York City man who was living in a truck that exploded in the East Village neighborhood on New Year's Day has been charged with ..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "US, Israel launch new strikes on Iran",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel a..."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "Blasts have been reported in Iran's capital and second-largest city. The explosions come amid rising tensions between the US and Iran...."
+    },
+    {
+        "source": "Deutsche Welle",
+        "title": "Severe storm washes out New Year celebrations across California",
+        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
+        "link": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-xml-mrss",
+        "summary": "A powerful storm battered California, triggering flash floods, mudslides, power outages and heavy snowfall. The extreme weather has also forced the un..."
     },
     {
         "source": "Deutsche Welle",
@@ -117,26 +138,5 @@
         "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
         "link": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-xml-mrss",
         "summary": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services \u2060have been severely disrupted, and hundreds of thousands of hou..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Murder of 9-year-old Roma girl shocks Hungary",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Pete..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/un-peacekeepers-begin-withdrawal-from-lebanon-amid-security-tensions/a-80332302?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The United Nations peacekeeping force in Lebanon has begun its phased withdrawal after nearly five decades. Some operations will continue until the en..."
-    },
-    {
-        "source": "Deutsche Welle",
-        "title": "Pope Leo calls for peace and salvation in New Year's message",
-        "image": "https://via.placeholder.com/800x450?text=No+Image+Available",
-        "link": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-xml-mrss",
-        "summary": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added th..."
     }
 ]
